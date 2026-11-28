@@ -1,5 +1,23 @@
 # Latest Games
 
+- Animaly Bar: NO HUMANITY! | 2026-11-28 ([Source: Fitgirl](https://fitgirl-repacks.site/animaly-bar-no-humanity/))
+  - [datanodes](https://datanodes.to/z33gasppdxdx/Animaly_Bar_NO_HUMANITY_--_fitgirl-repacks.site_--_.rar)
+  - [fuckingfast](https://fuckingfast.co/qpd2ztorxf5z#Animaly_Bar_NO_HUMANITY_--_fitgirl-repacks.site_--_.rar)
+  - [filekeeper](https://filekeeper.net/sg6bsouvjztr/Animaly_Bar_NO_HUMANITY_--_fitgirl-repacks.site_--_.rar)
+  - [1337x](https://1337x.to/torrent/6768585/Animaly-Bar-NO-HUMANITY-MULTi21-FitGirl-Repack/)
+  - <a href="magnet:?xt=urn:btih:24B84121C25454D95CD62B6BB8EB600B590263F2&dn=Animaly+Bar%3A+NO+HUMANITY%21+%28MULTi21%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+  - [rutor](https://rutor.info/torrent/1116665/animaly-bar-no-humanity!-2026-pc-repack-ot-fitgirl)
+  - <a href="magnet:?xt=urn:btih:24b84121c25454d95cd62b6bb8eb600b590263f2&dn=rutor.info_Animaly+Bar%3A+NO+HUMANITY%21+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+  - [tapochek](https://tapochek.net/viewtopic.php?p=3152949)
+- SULFUR: Original Soundtrack Bundle – v1.0 + Bonus OST | 2026-11-28 ([Source: Fitgirl](https://fitgirl-repacks.site/sulfur/))
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?6f85ce3d5e01ae6f#FK3G5EMkqxbnhQAkVgc9oajiqviV3FbWzKVXUJeSWKEV)
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?9ad2417dedbff81b#C6WG453p54gd4eZs9syjRZ6Fdo99zumTAaMxTsqj458a)
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?d5fa5719a95c9209#Bf9qUiAjn1curYvdvKS1sm77dxY3ZoiDWk5GQWJbvz1G)
+  - [1337x](https://1337x.to/torrent/6768152/SULFUR-Original-Soundtrack-Bundle-v1-0-Bonus-OST-MULTi13-FitGirl-Repack-Selective-Download-from-610-MB/)
+  - <a href="magnet:?xt=urn:btih:2174A76867789BBBDC8DCD6142B7BD7BE945247B&dn=SULFUR%3A+Original+Soundtrack+Bundle+%28v1.0+%2B+Bonus+OST%2C+MULTi13%29+%5BFitGirl+Repack%2C+Selective+Download+-+from+610+MB%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+  - [rutor](https://rutor.info/torrent/1116517/sulfur-original-soundtrack-bundle-v-1.0-dlc-2026-pc-repack-ot-fitgirl)
+  - <a href="magnet:?xt=urn:btih:2174a76867789bbbdc8dcd6142b7bd7be945247b&dn=rutor.info_SULFUR%3A+Original+Soundtrack+Bundle+%5Bv+1.0+%2B+DLC%5D+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+  - [tapochek](https://tapochek.net/viewtopic.php?p=3152806)
 - Reshine: Supporter Pack Bundle + 3 DLCs/Bonuses | 2026-11-27 ([Source: Fitgirl](https://fitgirl-repacks.site/reshine/))
   - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?ccb95c7e7c5a44e5#BmJ5W9fiGpSmdbLrB6kwG1JGi9fs5qWuaE65cBts4s7A)
   - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?0f52785f8a8773ac#4zp4v3jDZmEYzd3S43eNFNUkNBfNVTaPM7xuD9cXiEYU)
@@ -169,13 +187,3 @@
   - [keeplinks](https://www.keeplinks.org/p16/6acc120b418d8)
   - [filecrypt](https://filecrypt.cc/Container/07619A04EA.html)
   - [keeplinks](https://www.keeplinks.org/p16/6acc120284f42)
-- Forza Horizon 2 Ultimate Edition *PC Recompiled* | 2026-11-24 ([Source: Elamigos](https://elamigos.site/data/Forza_Horizon_2_Ultimate_Edition_MULTi11_-_ElAmigos.html))
-  - [filecrypt](https://filecrypt.cc/Container/037A46CC6F.html)
-  - [keeplinks](https://www.keeplinks.org/p16/6ada425f8f83c)
-  - [filecrypt](https://filecrypt.cc/Container/8FCFDBA2CD.html)
-  - [keeplinks](https://www.keeplinks.org/p16/6ada42533935e)
-- DriveClub *PC Recompiled* | 2026-11-24 ([Source: Elamigos](https://elamigos.site/data/DriveClub_MULTi14_-_ElAmigos.html))
-  - [filecrypt](https://filecrypt.cc/Container/E40630B8AD.html)
-  - [keeplinks](https://www.keeplinks.org/p16/6ad81968350d7)
-  - [filecrypt](https://filecrypt.cc/Container/3D3F8E2B60.html)
-  - [keeplinks](https://www.keeplinks.org/p16/6ad8195d981e5)
