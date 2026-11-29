@@ -3627,6 +3627,15 @@
   - Approximately Up Free Download (Build 24732738 + Co-op) | 2026-08-16 ([Source: SteamRIP](https://steamrip.com/approximately-up-free-download/))
     - [bzzhr](https://bzzhr.to/70nztfwdy386)
     - [fileditchfiles](https://fileditchfiles.st/balpha4/d5bd9a4f5c69366459e1/Approximately.Up-SteamRIP.com.rar)
+  - Appulse – v1.00.01 | 2026-11-29 ([Source: Fitgirl](https://fitgirl-repacks.site/appulse/))
+    - [datanodes](https://datanodes.to/xdrufzfo9kg6/Appulse_--_fitgirl-repacks.site_--_.rar)
+    - [fuckingfast](https://fuckingfast.co/ia0j2yg2a5fh#Appulse_--_fitgirl-repacks.site_--_.rar)
+    - [filekeeper](https://filekeeper.net/oiry4nwufcn3/Appulse_--_fitgirl-repacks.site_--_.rar)
+    - [1337x](https://1337x.to/torrent/6768746/Appulse-v1-00-01-MULTi10-FitGirl-Repack/)
+    - <a href="magnet:?xt=urn:btih:2AA55B85556656EB78264F657F89F39A67E004B4&dn=Appulse+%28v1.00.01%2C+MULTi10%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+    - [rutor](https://rutor.info/torrent/1116681/appulse-v-1.00.01-2026-pc-repack-ot-fitgirl)
+    - <a href="magnet:?xt=urn:btih:2aa55b85556656eb78264f657f89f39a67e004b4&dn=rutor.info_Appulse+%5Bv+1.00.01%5D+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+    - [tapochek](https://tapochek.net/viewtopic.php?p=3152984)
   - Apsulov End of Gods Deluxe Edition | 2020-01-09 ([Source: Elamigos](https://elamigos.site/data/Apsulov_End_of_Gods_Deluxe_Edition_MULTi12__ElAmigos_-_jYzYVfK6.html))
     - [filecrypt](https://www.filecrypt.cc/Container/4D64FC0ED3.html)
     - [keeplinks](https://www.keeplinks.org/p16/5ddd0fe164d64)
@@ -4359,6 +4368,15 @@
     - [tapochek](https://tapochek.net/viewtopic.php?p=2714667)
     - [hermietkreeft](https://pastefg.hermietkreeft.site/?8f31a5a5982fb9de#E9fkWrYoh18W6qt66B6nG4MyDHuN57NS7kGRhW8o29uu)
     - [pasteit](https://pasteit.top/paste.php?id=07e2fc1723efb2d840b77cf4bf)
+  - As Long As She Forgot | 2026-11-29 ([Source: Fitgirl](https://fitgirl-repacks.site/as-long-as-she-forgot/))
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?7f24155147f36108#DJUaHxjTkB81mH1W5uuvumwwCRmciFAasqPAGvvePwSa)
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?ddc058007cba68b2#AgHBrwVfuVUBX1bqYtJXYFTFvSun9oWtAymdxusXGPeU)
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?bd2b0d62c7c30c66#r6qDrPhzXpQUz16EzK2s2hB4HwfEb179tJQUFcwhdKn)
+    - [1337x](https://1337x.to/torrent/6769316/As-Long-As-She-Forgot-MULTi5-FitGirl-Repack-Selective-Download-from-6-4-GB/)
+    - <a href="magnet:?xt=urn:btih:E866241C2E37BE69DC750A4F94063BE253CC7FDF&dn=As+Long+As+She+Forgot+%28MULTi5%29+%5BFitGirl+Repack%2C+Selective+Download+-+from+6.4+GB%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+    - [rutor](https://rutor.info/torrent/1116865/as-long-as-she-forgot-2026-pc-repack-ot-fitgirl)
+    - <a href="magnet:?xt=urn:btih:e866241c2e37be69dc750a4f94063be253cc7fdf&dn=rutor.info_As+Long+As+She+Forgot+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+    - [tapochek](https://tapochek.net/viewtopic.php?p=3153185)
   - As Long As She Forgot Free Download | 2026-11-01 ([Source: SteamRIP](https://steamrip.com/as-long-as-she-forgot-free-download/))
     - [gofile](https://gofile.io/d/LMZj5kcI)
     - [bzzhr](https://bzzhr.to/tlq6v6j9uzn2)
