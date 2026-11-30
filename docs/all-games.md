@@ -2776,6 +2776,8 @@
     - [hermietkreeft](https://pastefg.hermietkreeft.site/?8b714917b8b4f2a8#dtbzM93VTK8apKD967ZmuEscmVEDf39cX5SntU4cJJd)
     - [crackhub](https://crackhub.site/aluna-sentinel-of-the-shards-v1-06-fitgirl-repack/)
     - [hermietkreeft](https://pastefg.hermietkreeft.site/?8e97d003fc61c56c#HzeeuGMUD2Px26tifvksxWCnueA3SMyF9kawyBMVPnW7)
+  - Am I Nima Free Download (v1.0.8) | 2026-11-30 ([Source: SteamRIP](https://steamrip.com/am-i-nima-free-download/))
+    - [megadb](https://megadb.net/7cdbb380caf088f1)
   - Amanda the Adventurer 2 Free Download (v1.0.5) | 2024-11-23 ([Source: SteamRIP](https://steamrip.com/amanda-the-adventurer-2-free-download/))
     - [gofile](https://gofile.io/d/CY3Xd1)
     - [megadb](https://megadb.net/8t5qmx5a2kif)
@@ -27003,6 +27005,9 @@
     - [1337x](https://1337x.to/torrent/6766152/Flick-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:5E9C000941FA5F3377B808A061450D0AA0220690&dn=Flick+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.skynetcloud.site%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
     - [tapochek](https://tapochek.net/viewtopic.php?p=3152025)
+  - Flick Free Download (v1.0) | 2026-11-30 ([Source: SteamRIP](https://steamrip.com/flick-free-download/))
+    - [gofile](https://gofile.io/d/KkbufdEJ)
+    - [megadb](https://megadb.net/134ba20bbafcede3)
   - Flight Catastrophe | 2025-04-06 ([Source: Fitgirl](https://fitgirl-repacks.site/flight-catastrophe/))
     - [1337x](https://1337x.to/torrent/6375861/Flight-Catastrophe-MULTi10-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:5F2F541A8548EB94C498C15A6A672852045B5001&dn=Flight+Catastrophe+%28MULTi10%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=udp%3A%2F%2Fbt2.archive.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fbt1.archive.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.filemail.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
@@ -44089,6 +44094,15 @@
     - [1fichier](https://1fichier.com/?9sgs0jx1xs3bzb6ggyg7)
   - Menace from the Deep Free Download (v1.10) | 2024-12-17 ([Source: SteamRIP](https://steamrip.com/menace-from-the-deep-free-download/))
     - [megadb](https://megadb.net/0mcvkmd40e0l)
+  - MeowFactory + Bonus OST | 2026-11-30 ([Source: Fitgirl](https://fitgirl-repacks.site/meowfactory/))
+    - [datanodes](https://datanodes.to/6uvatncpq5dm/MeowFactory_--_fitgirl-repacks.site_--_.rar)
+    - [fuckingfast](https://fuckingfast.co/ty9orv6f3w2r#MeowFactory_--_fitgirl-repacks.site_--_.rar)
+    - [filekeeper](https://filekeeper.net/e06fbqow2emi/MeowFactory_--_fitgirl-repacks.site_--_.rar)
+    - [1337x](https://1337x.to/torrent/6769355/MeowFactory-Bonus-OST-MULTi13-FitGirl-Repack/)
+    - <a href="magnet:?xt=urn:btih:30A9144E515D12E2AFD48DE04E8AD31AF3FF86D3&dn=MeowFactory+%28%2B+Bonus+OST%2C+MULTi13%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+    - [rutor](https://rutor.info/torrent/1116876/murzavod_meowfactory-dlc-2026-pc-repack-ot-fitgirl)
+    - <a href="magnet:?xt=urn:btih:30a9144e515d12e2afd48de04e8ad31af3ff86d3&dn=rutor.info_%D0%9C%D1%83%D1%80%D0%97%D0%B0%D0%B2%D0%BE%D0%B4+%2F+MeowFactory+%5B%2B+DLC%5D+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+    - [tapochek](https://tapochek.net/viewtopic.php?p=3153213)
   - Mercenaries 2 World in Flames | 2026-04-14 ([Source: Elamigos](https://elamigos.site/data/Mercenaries_2_World_in_Flames__ElAmigos_-_S2AFTNha.html))
     - [filecrypt](https://www.filecrypt.cc/Container/860EB8F035.html)
     - [keeplinks](https://www.keeplinks.org/p16/5ddd6ff4eabed)
@@ -63773,6 +63787,8 @@
     - [rutor](http://rutor.info/torrent/922869/showgunners-deluxe-edition-v-1.1.2.58602-dlcs-2023-pc-repack-ot-fitgirl)
     - <a href="magnet:?xt=urn:btih:6cc2984df8b70015b8b6638ac1d97c222a9e252c&dn=rutor.info_Showgunners%3A+Deluxe+Edition+%5Bv+1.1.2.58602+%2B+DLCs%5D+%282023%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
     - [tapochek](http://tapochek.net/viewtopic.php?p=2955543)
+  - SHRED A BILLION Free Download (v1.0.26) | 2026-11-30 ([Source: SteamRIP](https://steamrip.com/shred-a-billion-free-download/))
+    - [megadb](https://megadb.net/a28c5b936a8d834b)
   - Shred! Remastered – v2.0.0.2 | 2021-12-02 ([Source: Fitgirl](https://fitgirl-repacks.site/shred-remastered/))
     - [1337x](https://1337x.to/torrent/5071680/Shred-Remastered-v2-0-0-2-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:3558CEA65A2E46635C71BC0E7091AC60329FC752&dn=Shred%21+Remastered+%28v2.0.0.2%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2F46.148.18.250%3A2710&tr=udp%3A%2F%2Fopentor.org%3A2710&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2730%2Fannounce&tr=udp%3A%2F%2F9.rarbg.to%3A2770%2Fannounce&tr=udp%3A%2F%2Ftracker.pirateparty.gr%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.local%2Fannounce&tr=http%3A%2F%2Fretracker.ip.ncnet.ru%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fipv4.tracker.harry.lu%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce">Torrent</a>
