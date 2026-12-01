@@ -3297,6 +3297,13 @@
     - [rutor](https://rutor.info/torrent/1106385/anime-shop-simulator-otaku-edition-v-0.1.1-release-dlcs-2026-pc-repack-ot-fitgirl)
     - <a href="magnet:?xt=urn:btih:9710e91a2956e3c01c3f4c1bcb1823d0cff32c32&dn=rutor.info_Anime+Shop+Simulator%3A+Otaku+Edition+%5Bv+0.1.1+Release+%2B+DLC%27s%5D+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
     - [tapochek](https://tapochek.net/viewtopic.php?p=3139710)
+  - Annihilated + Bonus OST | 2026-12-01 ([Source: Fitgirl](https://fitgirl-repacks.site/annihilated/))
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?04628891ef5f2b4a#EFanHP3qYRxMZXo5jHJNedAohgNcfyZeFqxMGz99j6FG)
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?3c1d005c2236e065#3aWvWTiawtVb9tbMyZrJDKqqNUpMzoooMhr8xZD7iXqq)
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?b94e593ded70cabf#7AGb6YC9fCLetbuYSU8oB7AUEnmR63tkttUYAZoMXyaN)
+    - [1337x](https://1337x.to/torrent/6770923/Annihilated-Bonus-OST-MULTi3-FitGirl-Repack-Selective-Download-from-641-MB/)
+    - <a href="magnet:?xt=urn:btih:EDB209E9FD21A0C15B29C02A427092838C1BDE48&dn=Annihilated+%28%2B+Bonus+OST%2C+MULTi3%29+%5BFitGirl+Repack%2C+Selective+Download+-+from+641+MB%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.skynetcloud.site%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+    - [tapochek](https://tapochek.net/viewtopic.php?p=3153637)
   - Annihilated Free Download | 2026-11-11 ([Source: SteamRIP](https://steamrip.com/annihilated-free-download/))
     - [bzzhr](https://bzzhr.to/eha51v5e96fx)
     - [itsfileditchfiles](https://itsfileditchfiles.st/balpha46/b77f1f0cb4b0a02758da/Annihilated-SteamRIP.com.rar)
@@ -5042,6 +5049,15 @@
     - [keeplinks](https://www.keeplinks.org/p16/6afe38e272115)
     - [filecrypt](https://filecrypt.cc/Container/A5EE553EF0.html)
     - [keeplinks](https://www.keeplinks.org/p16/6afe38d9b3905)
+  - Astro Bot – v1.019.000 (Recompiled for PC v1.2.33) | 2026-12-01 ([Source: Fitgirl](https://fitgirl-repacks.site/astro-bot/))
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?c54c608304dee05a#8zyXnixJrACa4bEXHuduijYD1uzUxJPessZnCgaTfxyN)
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?d90e971fa949da37#AGWsayVMNvR2LLgzyFtxMgzZU5V7WqU85XornwbLNahT)
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?eef734b1c8ce7deb#EtBewNMhxEkNdD1FbPgMMYic72fkt7VxZhUvvgwG25ZN)
+    - [1337x](https://1337x.to/torrent/6770162/Astro-Bot-v1-019-000-Recompiled-for-PC-MULTi28-FitGirl-Repack/)
+    - <a href="magnet:?xt=urn:btih:DF49A5ECEA2433CF9B4184F4512FB83EF08C6EE8&dn=Astro+Bot+%28v1.019.000+-+Recompiled+for+PC%2C+MULTi28%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+    - [rutor](https://rutor.info/torrent/1117003/astro-bot-v-1.019.000-native-port-2024-pc-repack-ot-fitgirl)
+    - <a href="magnet:?xt=urn:btih:df49a5ecea2433cf9b4184f4512fb83ef08c6ee8&dn=rutor.info_Astro+Bot+%5Bv+1.019.000+%7C+Native+Port%5D+%282024%29+PC+%7C+Repack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+    - [tapochek](https://tapochek.net/viewtopic.php?p=3153455)
   - Astro Colony | 2026-07-09 ([Source: Elamigos](https://elamigos.site/data/Astro_Colony_MULTi12_-_ElAmigos.html))
     - [filecrypt](https://filecrypt.cc/Container/53ADB17C39.html)
     - [keeplinks](https://www.keeplinks.org/p16/6a66578c61869)
@@ -80125,6 +80141,8 @@
     - [keeplinks](https://www.keeplinks.org/p16/5dde46b95f333)
     - [filecrypt](https://www.filecrypt.cc/Container/DEA5FE7246.html)
     - [keeplinks](https://www.keeplinks.org/p16/5dde46bfd63b1)
+  - Warhammer 40,000: Dawn of War IV Free Download | 2026-12-01 ([Source: SteamRIP](https://steamrip.com/warhammer-40000-dawn-of-war-iv-free-download/))
+    - [bzzhr](https://bzzhr.to/jbh3bljikqtg)
   - Warhammer 40,000: Dawn of War – Definitive Edition Free Download | 2025-08-15 ([Source: SteamRIP](https://steamrip.com/warhammer-40000-dawn-of-war-definitive-edition-free-download/))
     - [buzzheavier](https://buzzheavier.com/rzi286p55mro)
     - [datanodes](https://datanodes.to/863eevbo6hjq)
