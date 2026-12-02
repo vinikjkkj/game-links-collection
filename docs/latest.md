@@ -1,5 +1,11 @@
 # Latest Games
 
+- Grand Theft Auto VI – v1.0.2.1 Xbox Series Recompile + Americas Launcher | 2026-12-02 ([Source: Fitgirl](https://fitgirl-repacks.site/grand-theft-auto-6-xbox-recompile/))
+  - [1337x](https://1337x.to/torrent/6771477/Grand-Theft-Auto-VI-v1-0-2-1-Xbox-Series-Recompile-Americas-Launcher-MULTi13-FitGirl-Repack/)
+  - <a href="magnet:?xt=urn:btih:00D4FB6A08723291E813E590AF693EA10214E3ED&dn=Grand+Theft+Auto+VI+%28v1.0.2.1+Xbox+Series+Recompile+%2B+Americas+Launcher%2C+MULTi13%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+  - [rutor](https://rutor.info/torrent/1117269/grand-theft-auto-vi-6-v-1.0.2.1-recomp-2026-pc-repack-ot-fitgirl)
+  - <a href="magnet:?xt=urn:btih:00d4fb6a08723291e813e590af693ea10214e3ed&dn=rutor.info_Grand+Theft+Auto+VI+%286%29+%5Bv+1.0.2.1+%7C+Recomp%5D+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+  - [tapochek](https://tapochek.net/viewtopic.php?p=3153825)
 - Annihilated + Bonus OST | 2026-12-01 ([Source: Fitgirl](https://fitgirl-repacks.site/annihilated/))
   - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?04628891ef5f2b4a#EFanHP3qYRxMZXo5jHJNedAohgNcfyZeFqxMGz99j6FG)
   - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?3c1d005c2236e065#3aWvWTiawtVb9tbMyZrJDKqqNUpMzoooMhr8xZD7iXqq)
@@ -181,8 +187,3 @@
   - [keeplinks](https://www.keeplinks.org/p16/6acff953a166a)
   - [filecrypt](https://filecrypt.cc/Container/AFF5E7AF95.html)
   - [keeplinks](https://www.keeplinks.org/p16/6acff94cd6e0d)
-- Neon Abyss 2 Deluxe Edition | 2026-11-24 ([Source: Elamigos](https://elamigos.site/data/Neon_Abyss_2_Deluxe_Edition_MULTi12_-_ElAmigos.html))
-  - [filecrypt](https://filecrypt.cc/Container/987023E28E.html)
-  - [keeplinks](https://www.keeplinks.org/p16/6ac8298284080)
-  - [filecrypt](https://filecrypt.cc/Container/70646C7AA4.html)
-  - [keeplinks](https://www.keeplinks.org/p16/6ac829775d9f3)
