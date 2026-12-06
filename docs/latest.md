@@ -1,5 +1,28 @@
 # Latest Games
 
+- Flashpoint Campaigns: Cold War – v3.1.0.10962s + DLC | 2026-12-06 ([Source: Fitgirl](https://fitgirl-repacks.site/flashpoint-campaigns-cold-war/))
+  - [datanodes](https://datanodes.to/q1lufcx86fhp/Flashpoint_Campaigns_Cold_War_--_fitgirl-repacks.site_--_.rar)
+  - [fuckingfast](https://fuckingfast.co/bo24t588hhsw#Flashpoint_Campaigns_Cold_War_--_fitgirl-repacks.site_--_.rar)
+  - [filekeeper](https://filekeeper.net/l4c32tztk9pi/Flashpoint_Campaigns_Cold_War_--_fitgirl-repacks.site_--_.rar)
+  - [1337x](https://1337x.to/torrent/6774144/Flashpoint-Campaigns-Cold-War-v3-1-0-10962s-DLC-FitGirl-Repack/)
+  - <a href="magnet:?xt=urn:btih:426FA0EA997F9A55FD427DDB17D6862C178E0D3E&dn=Flashpoint+Campaigns%3A+Cold+War+%28v3.1.0.10962s+%2B+DLC%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.skynetcloud.site%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+  - [tapochek](https://tapochek.net/viewtopic.php?p=3154689)
+- DRAGON QUEST MONSTERS: The Withered World – Digital Deluxe Edition, v1.0.1.0 + 19 DLCs | 2026-12-06 ([Source: Fitgirl](https://fitgirl-repacks.site/dragon-quest-monsters-the-withered-world/))
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?0426043914e9e9a5#9a8eG14wptwT1jXuQcG1rLReAFsav6LxzCrJb3VCrdyK)
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?90f755f0497a81b2#HJEnimab1MWte1T9gihC3eXSyJAsgsTTUcswyZpswD3d)
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?4e831bd9c2ed78ab#BHxy44Jux1W6ZUHQEECMg2DUTAq5CVdcsNtxTVqfj5w1)
+  - [1337x](https://1337x.to/torrent/6773685/DRAGON-QUEST-MONSTERS-The-Withered-World-Digital-Deluxe-Edition-v1-0-1-0-19-DLCs-MULTi9-FitGirl-Hypervisor-Repack/)
+  - <a href="magnet:?xt=urn:btih:6E2118E42A50A6C07E841675BB3B4BE913969EE5&dn=DRAGON+QUEST+MONSTERS%3A+The+Withered+World+-+Digital+Deluxe+Edition+%28v1.0.1.0+%2B+19+DLCs%2C+MULTi9%29+%5BFitGirl+Hypervisor+Repack%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.skynetcloud.site%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+  - [tapochek](https://tapochek.net/viewtopic.php?p=3154484)
+- Edge of Memories: Deluxe Edition + 5 DLCs/Bonuses | 2026-12-05 ([Source: Fitgirl](https://fitgirl-repacks.site/edge-of-memories/))
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?90770efd673da1d0#GeHPArddwoxBsJKFLcXeYJ4BpJ2sKUoDFaav4Rb5bzKn)
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?af7633eb7b03de6c#5TKisw2nH3RLmYQpZPREbp2y6jUTRY7LZZZw5z1f1yTQ)
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?6f2561cb7bb001b8#4KogdUhGv83fpEz8AMwhRJbFwiK9mL136n9j7BH2L3sZ)
+  - [1337x](https://1337x.to/torrent/6773669/Edge-of-Memories-Deluxe-Edition-5-DLCs-Bonuses-MULTi11-FitGirl-Repack-Selective-Download-from-13-1-GB/)
+  - <a href="magnet:?xt=urn:btih:C278A00FCA1E0E6D8E46BA2603F77E1EBDD7EAEC&dn=Edge+of+Memories%3A+Deluxe+Edition+%28%2B+5+DLCs%2FBonuses%2C+MULTi11%29+%5BFitGirl+Repack%2C+Selective+Download+-+from+13.1+GB%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+  - [rutor](https://rutor.info/torrent/1117828/edge-of-memories-deluxe-edition-dlcs-2026-pc-repack-ot-fitgirl)
+  - <a href="magnet:?xt=urn:btih:c278a00fca1e0e6d8e46ba2603f77e1ebdd7eaec&dn=rutor.info_Edge+of+Memories%3A+Deluxe+Edition+%5B%2B+DLCs%5D+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+  - [tapochek](https://tapochek.net/viewtopic.php?p=3154471)
 - Autobahn Police Simulator 4 Free Download | 2026-12-05 ([Source: SteamRIP](https://steamrip.com/autobahn-police-simulator-4-free-download/))
   - [bzzhr](https://bzzhr.to/tq5adhidmwx1)
 - Rayman Legends Retold + CrackFix + SaveFix | 2026-12-05 ([Source: Fitgirl](https://fitgirl-repacks.site/rayman-legends-retold/))
@@ -67,9 +90,3 @@
   - [bzzhr](https://bzzhr.to/z32bhudserfg)
 - Obey Me! Sinner’s Choice: Lucifer Free Download | 2026-12-05 ([Source: SteamRIP](https://steamrip.com/obey-me-sinners-choice-lucifer-free-download/))
   - [bzzhr](https://bzzhr.to/63t0zrq7gwa2)
-- ForgeTax Free Download | 2026-12-05 ([Source: SteamRIP](https://steamrip.com/forgetax-free-download/))
-  - [bzzhr](https://bzzhr.to/maatnjzqsp1i)
-- Booster Pack Heroes Free Download | 2026-12-05 ([Source: SteamRIP](https://steamrip.com/booster-pack-heroes-free-download/))
-  - [bzzhr](https://bzzhr.to/65ox2mz8fx17)
-- SCRAPSCRAP Free Download (Build 27073457) | 2026-12-05 ([Source: SteamRIP](https://steamrip.com/scrapscrap-free-download/))
-  - [megadb](https://megadb.net/5a7c8b1995202967)
