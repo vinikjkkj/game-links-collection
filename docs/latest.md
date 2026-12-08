@@ -1,5 +1,30 @@
 # Latest Games
 
+- Aksun | 2026-12-08 ([Source: Fitgirl](https://fitgirl-repacks.site/aksun/))
+  - [datanodes](https://datanodes.to/affmwxzioyqa/Aksun_--_fitgirl-repacks.site_--_.rar)
+  - [fuckingfast](https://fuckingfast.co/ilyonh5wb4iq#Aksun_--_fitgirl-repacks.site_--_.rar)
+  - [filekeeper](https://filekeeper.net/0kuzhfc252xj/Aksun_--_fitgirl-repacks.site_--_.rar)
+  - [1337x](https://1337x.to/torrent/6775456/Aksun-MULTi14-FitGirl-Repack/)
+  - <a href="magnet:?xt=urn:btih:58745B50010BDA76FE1D360248BAC6472CDD01A8&dn=Aksun+%28MULTi14%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+  - [rutor](https://rutor.info/torrent/1118212/aksun-2026-pc-repack-ot-fitgirl)
+  - <a href="magnet:?xt=urn:btih:58745b50010bda76fe1d360248bac6472cdd01a8&dn=rutor.info_Aksun+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+  - [tapochek](https://tapochek.net/viewtopic.php?p=3155088)
+- Aeterna Lucis – v1.25.0 | 2026-12-08 ([Source: Fitgirl](https://fitgirl-repacks.site/aeterna-lucis/))
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?1935697ca33d3f82#8e2kfvFWjEPeNJDJxzhQtW3m5avi9RYoJbutAB6khXZz)
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?c696705b27418040#3t1NBpTQ4Ub2phsGQnKXC9PrLz1UeeEw73WQsHS2GnMb)
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?d59143ef9d94684f#9VFm8F6iDsd1vpbGEDSckwZYQXVAQ1gww9K3Cj1CALQb)
+  - [1337x](https://1337x.to/torrent/6775284/Aeterna-Lucis-v1-25-0-MULTi11-FitGirl-Repack/)
+  - <a href="magnet:?xt=urn:btih:A2E4C8E013C3FD6EE9BACB4A5C0130B86D41C45C&dn=Aeterna+Lucis+%28v1.25.0%2C+MULTi11%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+  - [rutor](https://rutor.info/torrent/1118182/aeterna-lucis-v-1.25.0-2026-pc-repack-ot-fitgirl)
+  - <a href="magnet:?xt=urn:btih:a2e4c8e013c3fd6ee9bacb4a5c0130b86d41c45c&dn=rutor.info_Aeterna+Lucis+%5Bv+1.25.0%5D+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+  - [tapochek](https://tapochek.net/viewtopic.php?p=3155051)
+- Attack on Titan 3 / A.O.T. 3 – v01.02.00 + 6 DLCs | 2026-12-08 ([Source: Fitgirl](https://fitgirl-repacks.site/attack-on-titan-3/))
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?47d0f27d5a691dfa#ChrbHonMdmGS9kUcYfs6dHQeiepdi82K8KsejT7HT9q3)
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?bd1d1b071f3b0545#9Ha8u9Xtx9XCyUgxtSqz1WiXcZKobegazDTgJ8oDuRYa)
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?14162fe30635025d#EYbb7SWogHS2dWkvS6QGDbfpGzPFxAvsXhEdixk3BLEu)
+  - [1337x](https://1337x.to/torrent/6774841/Attack-on-Titan-3-A-O-T-3-v01-02-00-6-DLCs-MULTi9-FitGirl-Repack/)
+  - <a href="magnet:?xt=urn:btih:F148AB94B2947016B591A14BA8522A8139B28EE4&dn=Attack+on+Titan+3+%2F+A.O.T.+3+%28v01.02.00+%2B+6+DLCs%2C+MULTi9%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.skynetcloud.site%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+  - [tapochek](https://tapochek.net/viewtopic.php?p=3154959)
 - Horses of Hoofprint Bay – v1.0.1 | 2026-12-07 ([Source: Fitgirl](https://fitgirl-repacks.site/horses-of-hoofprint-bay/))
   - [datanodes](https://datanodes.to/8swec5wu4e7h/Horses_of_Hoofprint_Bay_--_fitgirl-repacks.site_--_.rar)
   - [fuckingfast](https://fuckingfast.co/uz8g644xnfwx#Horses_of_Hoofprint_Bay_--_fitgirl-repacks.site_--_.rar)
@@ -97,9 +122,3 @@
 - Car Flipper Free Download (Build 27099800 + Co-op) | 2026-12-05 ([Source: SteamRIP](https://steamrip.com/car-flipper-free-download/))
   - [gofile](https://gofile.io/d/N2cRBeuZ)
   - [bzzhr](https://bzzhr.to/fzpoi8skf2q2)
-- Dirt Town Free Download (Build 27140130 + Online) | 2026-12-05 ([Source: SteamRIP](https://steamrip.com/dirt-town-free-download/))
-  - [bzzhr](https://bzzhr.to/il1vxvkzduaq)
-- One More Lawn Free Download (Build 27046512 + Co-op) | 2026-12-05 ([Source: SteamRIP](https://steamrip.com/one-more-lawn-free-download/))
-  - [bzzhr](https://bzzhr.to/z6qcunnwwebv)
-- Grand Theft Timeline Free Download (Build 26945369 + Co-op) | 2026-12-05 ([Source: SteamRIP](https://steamrip.com/grand-theft-timeline-free-download/))
-  - [bzzhr](https://bzzhr.to/5rv5xetdqb1u)
