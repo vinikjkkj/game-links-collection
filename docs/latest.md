@@ -1,5 +1,17 @@
 # Latest Games
 
+- Drunken Goddess Reflux Free Download | 2026-12-09 ([Source: SteamRIP](https://steamrip.com/drunken-goddess-reflux-free-download/))
+  - [megadb](https://megadb.net/b9e904a96027e141)
+  - [bzzhr](https://bzzhr.to/8brewbrqpm9x)
+- Autobahn Police Simulator 4: International Edition – v1.0.3.14544 + 7 DLCs | 2026-12-09 ([Source: Fitgirl](https://fitgirl-repacks.site/autobahn-police-simulator-4/))
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?4153c31b9c1676c2#FXq4RYpY5EarPacuE4vyLMdW42rd3wzve9kos8C6Ztmq)
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?34a705d981cd2033#J6ADvXWRxFaUwkQQCcjE8GThnvcAyachk3ghgoHdq1WW)
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?e6a83792302ab7b1#DYoN5viHE8wmGJSDJWiwHjEDyFzqPXYArYNZaZjNzD8a)
+  - [1337x](https://1337x.to/torrent/6775542/Autobahn-Police-Simulator-4-International-Edition-v1-0-3-14544-7-DLCs-MULTi8-FitGirl-Repack/)
+  - <a href="magnet:?xt=urn:btih:E13EE06A123B03B7B75EB323903C963A4BCACD3E&dn=Autobahn+Police+Simulator+4%3A+International+Edition+%28v1.0.3.14544+%2B+7+DLCs%2C+MULTi8%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.skynetcloud.site%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+  - [tapochek](https://tapochek.net/viewtopic.php?p=3155102)
+- Quadrillion Carrots Free Download | 2026-12-09 ([Source: SteamRIP](https://steamrip.com/quadrillion-carrots-free-download/))
+  - [megadb](https://megadb.net/a131d2026165c0ec)
 - Aksun | 2026-12-08 ([Source: Fitgirl](https://fitgirl-repacks.site/aksun/))
   - [datanodes](https://datanodes.to/affmwxzioyqa/Aksun_--_fitgirl-repacks.site_--_.rar)
   - [fuckingfast](https://fuckingfast.co/ilyonh5wb4iq#Aksun_--_fitgirl-repacks.site_--_.rar)
@@ -110,15 +122,3 @@
   - [bzzhr](https://bzzhr.to/36dcvz8c5p58)
 - Aeterna Lucis Free Download | 2026-12-05 ([Source: SteamRIP](https://steamrip.com/aeterna-lucis-free-download/))
   - [bzzhr](https://bzzhr.to/z5daq3mz2yc4)
-- Book Nook Free Download | 2026-12-05 ([Source: SteamRIP](https://steamrip.com/book-nook-free-download/))
-  - [bzzhr](https://bzzhr.to/vs2947ypj9rt)
-- After the Wane + Bonus OST | 2026-12-05 ([Source: Fitgirl](https://fitgirl-repacks.site/after-the-wane/))
-  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?4b771d633d040b74#6cvc7PzVykwQ3kWgbxT4RSaqDwaEmsUPD54d3CxrmakF)
-  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?89d73a0001302944#3VdY13uUNDA9FusYXoP1jsGDZ34ffBDBCaZt8duWy216)
-  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?6072fa4cb8c431ca#Ed9dvDWGjCY7y8eoueaH1Hz4sBj5pewG8eDD4oDjn8RF)
-  - [1337x](https://1337x.to/torrent/6773491/After-the-Wane-Bonus-OST-ENG-FRA-FitGirl-Repack-Selective-Download-from-1-6-GB/)
-  - <a href="magnet:?xt=urn:btih:7664EC9DC6BE9744EBC36F5BEE7C86B720509C5E&dn=After+the+Wane+%28%2B+Bonus+OST%2C+ENG%2FFRA%29+%5BFitGirl+Repack%2C+Selective+Download+-+from+1.6+GB%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.skynetcloud.site%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
-  - [tapochek](https://tapochek.net/viewtopic.php?p=3154367)
-- Car Flipper Free Download (Build 27099800 + Co-op) | 2026-12-05 ([Source: SteamRIP](https://steamrip.com/car-flipper-free-download/))
-  - [gofile](https://gofile.io/d/N2cRBeuZ)
-  - [bzzhr](https://bzzhr.to/fzpoi8skf2q2)
