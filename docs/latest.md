@@ -1,5 +1,12 @@
 # Latest Games
 
+- Professor Layton and the New World of Steam | 2026-12-10 ([Source: Fitgirl](https://fitgirl-repacks.site/professor-layton-and-the-new-world-of-steam/))
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?863c00b13b865d34#FceaCMcw51rTWmoMGcFbhRH6x1KgeYAXLwyv1iNBVKBb)
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?7d4cf67039e00873#6S48uDAQQ8juwPYf7dVdcsquzTjwCMXiWaeMXeJxudYh)
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?5b87c48a343690d3#4CkXzywWqfMwk1ZS6QHRn9cPBY9opMnjs3efpBZMjzRd)
+  - [1337x](https://1337x.to/torrent/6776712/Professor-Layton-and-the-New-World-of-Steam-MULTi8-FitGirl-Repack/)
+  - <a href="magnet:?xt=urn:btih:498742AEF715136D82D1C68C5E3C624AAED7B25B&dn=Professor+Layton+and+the+New+World+of+Steam+%28MULTi8%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+  - [tapochek](https://tapochek.net/viewtopic.php?p=3155437)
 - Professor Layton and the New World of Steam Free Download | 2026-12-10 ([Source: SteamRIP](https://steamrip.com/professor-layton-and-the-new-world-of-steam-free-download/))
   - [gofile](https://gofile.io/d/hcwOXQJ4)
   - [bzzhr](https://bzzhr.to/b0b94o3yryhj)
@@ -128,5 +135,3 @@
   - [bzzhr](https://bzzhr.to/8fqv2bqoju5f)
 - Transience Free Download | 2026-12-05 ([Source: SteamRIP](https://steamrip.com/transience-free-download/))
   - [bzzhr](https://bzzhr.to/vnc396u927sm)
-- The Journey Home Free Download | 2026-12-05 ([Source: SteamRIP](https://steamrip.com/the-journey-home-free-download/))
-  - [bzzhr](https://bzzhr.to/a74dn5qwmuy2)
