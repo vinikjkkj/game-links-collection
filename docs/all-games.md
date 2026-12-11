@@ -19686,6 +19686,15 @@
     - [tapochek](https://tapochek.net/viewtopic.php?p=3006239)
   - Don’t Escape: 4 Days in a Wasteland Free Download (v1.2.1) | 2024-03-09 ([Source: SteamRIP](https://steamrip.com/dont-escape-4-days-in-a-wasteland-free-download-1l/))
     - [megadb](https://megadb.net/8oaw8rk6kkll)
+  - Don’t Fret – v6255 | 2026-12-10 ([Source: Fitgirl](https://fitgirl-repacks.site/dont-fret/))
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?16fa3a72e2c052f8#Bfw2xapHmLyE67VGgXEXmyMggBXTH7CZUD48BZSZUx4K)
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?79d21b6ac53603be#5MNwmkziDGjEpp3w3X4tTkosUmQG7Yfz9aUvx1KR6yuf)
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?86b14703a756476a#Bq7yVkMRgBSPR3wHE9TugbJwdYHBg9HY6Z7xTd7AYccj)
+    - [1337x](https://1337x.to/torrent/6776921/Don-t-Fret-v6255-MULTi9-FitGirl-Repack/)
+    - <a href="magnet:?xt=urn:btih:12A71F4881F58E303674943B89A2699F8393CF01&dn=Don%26%23039%3Bt+Fret+%28v6255%2C+MULTi9%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+    - [rutor](https://rutor.info/torrent/1118477/dont-fret-v-6255-2026-pc-repack-ot-fitgirl)
+    - <a href="magnet:?xt=urn:btih:12a71f4881f58e303674943b89a2699f8393cf01&dn=rutor.info_Don%27t+Fret+%5Bv+6255%5D+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+    - [tapochek](https://tapochek.net/viewtopic.php?p=3155464)
   - Don’t Knock Twice | 2017-09-05 ([Source: Fitgirl](https://fitgirl-repacks.site/dont-knock-twice/))
     - [1337x](http://1337x.to/torrent/2420777/Don-t-Knock-Twice-MULTi9-FitGirl-Repack/)
     - [rutor](http://rutor.info/torrent/585168/dont-knock-twice-2017-pc-repack-ot-fitgirl)
