@@ -17211,6 +17211,13 @@
     - [1337x](https://1337x.to/torrent/6590128/Dear-me-I-was-MULTi9-FitGirl-Repack-Selective-Download-from-1-6-GB/)
     - <a href="magnet:?xt=urn:btih:CAD70A100B9CA3BE571345BBF77534B3D4B9C109&dn=Dear+me%2C+I+was...+%28MULTi9%29+%5BFitGirl+Repack%2C+Selective+Download+-+from+1.6+GB%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.skynetcloud.site%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
     - [tapochek](https://tapochek.net/viewtopic.php?p=3104110)
+  - Death at Fleming Manor | 2026-12-12 ([Source: Fitgirl](https://fitgirl-repacks.site/death-at-fleming-manor/))
+    - [datanodes](https://datanodes.to/pe1ddxpj93wo/Death_at_Fleming_Manor_--_fitgirl-repacks.site_--_.rar)
+    - [fuckingfast](https://fuckingfast.co/gdm8y3m52r12#Death_at_Fleming_Manor_--_fitgirl-repacks.site_--_.rar)
+    - [filekeeper](https://filekeeper.net/1hcq1akev864/Death_at_Fleming_Manor_--_fitgirl-repacks.site_--_.rar)
+    - [1337x](https://1337x.to/torrent/6778049/Death-at-Fleming-Manor-MULTi5-FitGirl-Repack/)
+    - <a href="magnet:?xt=urn:btih:3BB2A12971F4A79BFC8E44AE0E8C6D8E212F5C99&dn=Death+at+Fleming+Manor+%28MULTi5%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.skynetcloud.site%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+    - [tapochek](https://tapochek.net/viewtopic.php?p=3155867)
   - Death Below | 2022-12-18 ([Source: Fitgirl](https://fitgirl-repacks.site/death-below/))
     - [1337x](https://1337x.to/torrent/5490863/Death-Below-MULTi12-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:1A4DC9499F11A6BFC09F09E209EDDDFBFF2B44FC&dn=Death+Below+%28MULTi12%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969&tr=udp%3A%2F%2Fopentor.org%3A2710&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fipv4.tracker.harry.lu%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fretracker.lanta-net.ru%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.cyberia.is%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.moeking.me%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
@@ -30210,6 +30217,15 @@
   - Goldenjar Fall | 2023-10-13 ([Source: Fitgirl](https://fitgirl-repacks.site/goldenjar-fall/))
     - [1337x](https://1337x.to/torrent/5844987/Goldenjar-Fall-ENG-ESP-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:E749D0EC72C0C54A2114C81B322E743BB9EABFA5&dn=Goldenjar+Fall+%28ENG%2FESP%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+  - Goldilock One: The Mists of Jakaira – v0.0.90.2 | 2026-12-11 ([Source: Fitgirl](https://fitgirl-repacks.site/goldilock-one-the-mists-of-jakaira/))
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?65f5c7bf498d20c3#6vZJ1kvKzDFMMNGtqSZob93utu3FAX9zb9D3vwR2DUCG)
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?937e85d946611cae#J6HN4wAvCubHJbWqsorKv5yjDME3GpgFzgqRSgng279T)
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?d8e48906000424fb#6zrQLEE1Y7YyHCwHoN8vFbMpQMhCvXyyw6sS1Y2CwwaS)
+    - [1337x](https://1337x.to/torrent/6777609/Goldilock-One-The-Mists-of-Jakaira-v0-0-90-2-MULTi16-FitGirl-Repack/)
+    - <a href="magnet:?xt=urn:btih:B6B8569480AFB45AAE7C7161C668B395B075A63E&dn=Goldilock+One%3A+The+Mists+of+Jakaira+%28v0.0.90.2%2C+MULTi16%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+    - [rutor](https://rutor.info/torrent/1118614/goldilock-one-the-mists-of-jakaira-v-0.0.90.2-2026-pc-repack-ot-fitgirl)
+    - <a href="magnet:?xt=urn:btih:b6b8569480afb45aae7c7161c668b395b075a63e&dn=rutor.info_Goldilock+One%3A+The+Mists+of+Jakaira+%5Bv+0.0.90.2%5D+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+    - [tapochek](https://tapochek.net/viewtopic.php?p=3155660)
   - Golem Gates – v20180526 | 2018-06-03 ([Source: Fitgirl](https://fitgirl-repacks.site/golem-gates/))
     - [1337x](http://1337x.to/torrent/3034212/Golem-Gates-v20180526-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:70792C57C8D833172DE1256487A5F250A4D135C6">Torrent</a>
@@ -47752,6 +47768,8 @@
     - [gofile](https://gofile.io/d/Gm6Pz3)
     - [megadb](https://megadb.net/opvio0k0xj1g)
     - [buzzheavier](https://buzzheavier.com/cg3h91b33lcz)
+  - Mycelarium Free Download | 2026-12-12 ([Source: SteamRIP](https://steamrip.com/mycelarium-free-download/))
+    - [bzzhr](https://bzzhr.to/05tk8vuf1ug1)
   - Mycopunk Free Download (v1.6.6 + Co-op) | 2026-01-21 ([Source: SteamRIP](https://steamrip.com/mycopunk-free-download/))
     - [gofile](https://gofile.io/d/1DKmAQ)
     - [megadb](https://megadb.net/3del2g8sov7m)
@@ -79626,6 +79644,8 @@
     - [keeplinks](https://www.keeplinks.org/p16/5dde4368d64c1)
     - [filecrypt](https://www.filecrypt.cc/Container/3E6364983C.html)
     - [keeplinks](https://www.keeplinks.org/p16/5dde436e55a89)
+  - Unharvest Free Download | 2026-12-12 ([Source: SteamRIP](https://steamrip.com/unharvest-free-download/))
+    - [bzzhr](https://bzzhr.to/7z034hev39ul)
   - Unholy | 2023-09-28 ([Source: Elamigos](https://elamigos.site/data/Unholy_MULTi12_-_ElAmigos.html))
     - [filecrypt](https://www.filecrypt.cc/Container/235D2A8A76.html)
     - [keeplinks](https://www.keeplinks.org/p16/64b99308d0481)
@@ -80650,6 +80670,8 @@
     - [1fichier](https://1fichier.com/?o5hk9qom02j1acaprtjm)
     - [buzzheavier](https://buzzheavier.com/3is42p5qk08o)
     - [datanodes](https://datanodes.to/w1x0cwijhq1s/Watch-Dogs-Legion-SteamRIP.com.rar)
+  - Water TD Free Download | 2026-12-12 ([Source: SteamRIP](https://steamrip.com/water-td-free-download/))
+    - [bzzhr](https://bzzhr.to/vdbbjw50io5l)
   - Waterpark Simulator | 2025-07-31 ([Source: Elamigos](https://elamigos.site/data/Waterpark_Simulator_MULTi15_-_ElAmigos.html))
     - [filecrypt](https://filecrypt.cc/Container/79EAF5D3D2.html)
     - [keeplinks](https://www.keeplinks.org/p16/6a6ce1a003100)
