@@ -1,5 +1,17 @@
 # Latest Games
 
+- Grand Theft Auto VI / GTA 6 Free Download (v1.0.2.1) | 2026-12-15 ([Source: SteamRIP](https://steamrip.com/grand-theft-auto-vi-free-download/))
+  - [bzzhr](https://bzzhr.to/tm6zkbbzs45n)
+  - [gofile](https://gofile.io/d/ohLIqc5Z)
+- 4:AM | 2026-12-15 ([Source: Fitgirl](https://fitgirl-repacks.site/4am/))
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?935b5b5edbead66e#JE5GhF5MaPEsjjFsXwo6zR7353prarJRVaLrgDwJWnVw)
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?59b43c620bbb5846#AFfcuZ4kYMByUtdcLZM2KrsoiPUJTiZgoW1YewDVcecR)
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?6b461bcb64088e63#EisenDapu2PfNL4V5ZToASwTEQZdJnfThU8vKAaJeGEt)
+  - [1337x](https://1337x.to/torrent/6779383/4-AM-MULTi14-FitGirl-Repack/)
+  - <a href="magnet:?xt=urn:btih:4B9B7B8E09D47F9C3C5A27FE42C3E0BE2EFF35AB&dn=4%3AAM+%28MULTi14%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+  - [rutor](https://rutor.info/torrent/1119033/4am-2026-pc-repack-ot-fitgirl)
+  - <a href="magnet:?xt=urn:btih:4b9b7b8e09d47f9c3c5a27fe42c3e0be2eff35ab&dn=rutor.info_4%3AAM+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+  - [tapochek](https://tapochek.net/viewtopic.php?p=3156367)
 - CRYMELIGHT + 3 DLCs | 2026-12-14 ([Source: Fitgirl](https://fitgirl-repacks.site/crymelight/))
   - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?50daf8be63afa1fb#BvDB6XsUkXEboHk7x3aATnUHY6NgdUA7by1QRCPVEVpc)
   - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?45ad6a81e9188c74#FbnoSyNTSfuzZG923TmN4rVgJEg4o7Q67cB76CB5iEif)
@@ -150,7 +162,3 @@
   - [rutor](https://rutor.info/torrent/1118094/horses-of-hoofprint-bay-v-1.0.1-2026-pc-repack-ot-fitgirl)
   - <a href="magnet:?xt=urn:btih:dde2aa0b4bb9d12466c9cdc1b22de4f77435d73a&dn=rutor.info_Horses+of+Hoofprint+Bay+%5Bv+1.0.1%5D+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
   - [tapochek](https://tapochek.net/viewtopic.php?p=3154897)
-- The Regreening Free Download | 2026-12-07 ([Source: SteamRIP](https://steamrip.com/the-regreening-free-download/))
-  - [bzzhr](https://bzzhr.to/kclcakcoo58q)
-- Rogoz Fishing Free Download | 2026-12-07 ([Source: SteamRIP](https://steamrip.com/rogoz-fishing-free-download/))
-  - [bzzhr](https://bzzhr.to/n09dpfzmgbu9)
