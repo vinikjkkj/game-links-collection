@@ -9635,6 +9635,8 @@
     - [1337x](https://1337x.to/torrent/6491319/Brews-Bastards-v1-1-9-0-MULTi7-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:160F511EC453FF1C6F1AEFE066A95A8DCA6DA501&dn=Brews+%26amp%3B+Bastards+%28v1.1.9.0%2C+MULTi7%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=udp%3A%2F%2Fbt2.archive.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fbt1.archive.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.filemail.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
     - [tapochek](https://tapochek.net/viewtopic.php?p=3078494)
+  - Brick by Brick: Tidy Up the Small Town! Free Download | 2026-12-19 ([Source: SteamRIP](https://steamrip.com/brick-by-brick-tidy-up-the-small-town-free-download/))
+    - [bzzhr](https://bzzhr.to/8a1dpl8a9bwe)
   - Brick Rigs Free Download (v1.10.6) | 2026-02-21 ([Source: SteamRIP](https://steamrip.com/brick-rigs-free-download-1s/))
     - [gofile](https://gofile.io/d/cSQe8h)
     - [megadb](https://megadb.net/3nyxf2ydakbu)
@@ -32295,6 +32297,15 @@
     - [keeplinks](https://www.keeplinks.org/p16/5fad559519e8d)
     - [filecrypt](https://www.filecrypt.cc/Container/A2BF027694.html)
     - [keeplinks](https://www.keeplinks.org/p16/5fad5580e37f0)
+  - Handmancers – v1.0.1 | 2026-12-19 ([Source: Fitgirl](https://fitgirl-repacks.site/handmancers/))
+    - [datanodes](https://datanodes.to/am0kdl37qktv/Handmancers_--_fitgirl-repacks.site_--_.rar)
+    - [fuckingfast](https://fuckingfast.co/rxg12wyzldxt#Handmancers_--_fitgirl-repacks.site_--_.rar)
+    - [filekeeper](https://filekeeper.net/27ot7edsh7id/Handmancers_--_fitgirl-repacks.site_--_.rar)
+    - [1337x](https://1337x.to/torrent/6782240/Handmancers-v1-0-1-MULTi14-FitGirl-Repack/)
+    - <a href="magnet:?xt=urn:btih:544530B221D7F915DB10943666A844E5882C0FD9&dn=Handmancers+%28v1.0.1%2C+MULTi14%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+    - [rutor](https://rutor.info/torrent/1119762/handmancers-v-1.0.1-2026-pc-repack-ot-fitgirl)
+    - <a href="magnet:?xt=urn:btih:544530b221d7f915db10943666a844e5882c0fd9&dn=rutor.info_Handmancers+%5Bv+1.0.1%5D+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+    - [tapochek](https://tapochek.net/viewtopic.php?p=3157241)
   - Handyman Corporation Free Download (v1.0.1.3) | 2024-03-11 ([Source: SteamRIP](https://steamrip.com/handyman-corporation-free-download-1r/))
     - [megadb](https://megadb.net/apr17pwt27yy)
   - Handyman Corporation – v1.0.1.0 | 2023-01-28 ([Source: Fitgirl](https://fitgirl-repacks.site/handyman-corporation/))
@@ -37694,6 +37705,8 @@
     - [gofile](https://gofile.io/d/ouoS4q)
     - [megadb](https://megadb.net/9h1r8e85lofu)
     - [buzzheavier](https://buzzheavier.com/xucuiyc6das7)
+  - just volleyball Free Download | 2026-12-19 ([Source: SteamRIP](https://steamrip.com/just-volleyball-free-download/))
+    - [bzzhr](https://bzzhr.to/61l980mhd0fe)
   - Just Xiangqi – v1.1.0 | 2025-02-25 ([Source: Fitgirl](https://fitgirl-repacks.site/just-xiangqi/))
     - [datanodes](https://datanodes.to/vfwlhfpuroo6/Just_Xiangqi_--_fitgirl-repacks.site_--_.rar)
     - [fuckingfast](https://fuckingfast.co/61ntqmgp07qm#Just_Xiangqi_--_fitgirl-repacks.site_--_.rar)
@@ -37713,6 +37726,15 @@
     - [hermietkreeft](https://pastefg.hermietkreeft.site/?9255a483c120f084#BGD37fe9fmvMmUM64X2k7AvoSK4cEYajAV2zdesBwnyD)
     - [hermietkreeft](https://pastefg.hermietkreeft.site/?ed680784a881a971#HdV9VLH2sRGDDrQuvyugHeZdyH1UXCoNh4Gn6R8Hj7co)
     - [hermietkreeft](https://pastefg.hermietkreeft.site/?060b07140c62a8eb#G1w8kgajq1XwzwAXVJDbz6B2BrasskFHWrocq2qu3cTy)
+  - Jyoka: Castle Town | 2026-12-18 ([Source: Fitgirl](https://fitgirl-repacks.site/jyoka-castle-town/))
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?4160af3e797e2ade#5u8gEELLHSUPN5QzqBVT1artDh7fD6jehPu3zG2ytTTS)
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?ce5751469645ef21#EUggqoEjyKs5uFe3jVLaP3cmmKFFiX5eCorSA9SPC9di)
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?4d28c9aded3ee35a#GZK5gmLQM57FDF1kv25KgEYMV3nvMv4bowaWw74Wyr6N)
+    - [1337x](https://1337x.to/torrent/6781727/Jyoka-Castle-Town-MULTi6-FitGirl-Repack/)
+    - <a href="magnet:?xt=urn:btih:AA9D435773193292A48E04A6EC402475615AFC53&dn=Jyoka%3A+Castle+Town+%28MULTi6%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+    - [rutor](https://rutor.info/torrent/1119629/jyoka-castle-town-2026-pc-repack-ot-fitgirl)
+    - <a href="magnet:?xt=urn:btih:aa9d435773193292a48e04a6ec402475615afc53&dn=rutor.info_Jyoka+-Castle+town-+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+    - [tapochek](https://tapochek.net/viewtopic.php?p=3157097)
 
 - Initial: K
   - K-pop Idol Stories: Road to Debut Free Download | 2026-07-20 ([Source: SteamRIP](https://steamrip.com/k-pop-idol-stories-road-to-debut-free-download/))
@@ -38314,6 +38336,8 @@
     - [1337x](http://1337x.to/torrent/3907543/KILL-la-KILL-IF-v1-01-MULTi9-FitGirl-Repack-Selective-Download-from-1-7-GB/)
     - [tapochek](http://tapochek.net/viewtopic.php?p=2605012)
     - [paste2](https://paste2.org/v3pY8ANz)
+  - Kill The Clock Free Download | 2026-12-19 ([Source: SteamRIP](https://steamrip.com/kill-the-clock-free-download/))
+    - [bzzhr](https://bzzhr.to/clig3la296jm)
   - Kill The Crows Free Download | 2024-03-10 ([Source: SteamRIP](https://steamrip.com/kill-the-crows-free-download-y1/))
     - [megadb](https://megadb.net/g5mr4fko6ex7)
   - Kill The Shadow | 2026-08-12 ([Source: Fitgirl](https://fitgirl-repacks.site/kill-the-shadow/))
@@ -50240,6 +50264,8 @@
   - Norland Free Download (v0.4927.8376.0) | 2026-01-04 ([Source: SteamRIP](https://steamrip.com/norland-free-download/))
     - [megadb](https://megadb.net/ml6g4gjbroks)
     - [buzzheavier](https://buzzheavier.com/yaf64l9sh4p0)
+  - Normal Golf Game Free Download | 2026-12-19 ([Source: SteamRIP](https://steamrip.com/normal-golf-game-free-download/))
+    - [bzzhr](https://bzzhr.to/240001y4eyjv)
   - NORR Part II: Will Walker | 2021-10-05 ([Source: Fitgirl](https://fitgirl-repacks.site/norr-part-2-will-walker/))
     - [1337x](https://1337x.to/torrent/5006469/NORR-Part-II-Will-Walker-ENG-RUS-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:6BE442C3024867CFD9CE10D21D90D5C662DF3D3F&dn=NORR+Part+II%3A+Will+Walker+%28ENG%2FRUS%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2F46.148.18.250%3A2710&tr=udp%3A%2F%2Fopentor.org%3A2710&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2730%2Fannounce&tr=udp%3A%2F%2F9.rarbg.to%3A2770%2Fannounce&tr=udp%3A%2F%2Ftracker.pirateparty.gr%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.local%2Fannounce&tr=http%3A%2F%2Fretracker.ip.ncnet.ru%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fipv4.tracker.harry.lu%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce">Torrent</a>
@@ -64897,6 +64923,8 @@
       - [Sker.Ritual.Anniversary.Update.v1.3.1.25556-RUNE.rar](https://filecrypt.cc/Container/7C4572036E.html)
       - [Sker.Ritual.Anniversary.Update.v1.3.2.25602.incl.DLC-RUNE.rar](https://filecrypt.cc/Container/52A292BFE2.html)
       - [Sker.Ritual.Anniversary.Update.v1.3.3.25626-RUNE.rar](https://filecrypt.cc/Container/51AAF44446.html)
+  - Ski-E-O! Ski Resort Tycoon Free Download | 2026-12-19 ([Source: SteamRIP](https://steamrip.com/ski-e-o-ski-resort-tycoon-free-download/))
+    - [bzzhr](https://bzzhr.to/n0woqhbnr6sj)
   - Skibidi Toilets: Invasion + Windows 7 Fix | 2024-02-16 ([Source: Fitgirl](https://fitgirl-repacks.site/skibidi-toilets-invasion/))
     - [1337x](https://1337x.to/torrent/5993865/Skibidi-Toilets-Invasion-Windows-7-Fix-MULTi3-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:401337AF71D459FA1685CDEA7E763E98CDA5EA00&dn=Skibidi+Toilets%3A+Invasion+%28%2B+Windows+7+Fix%2C+MULTi3%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
@@ -78408,6 +78436,8 @@
     - [keeplinks](https://www.keeplinks.org/p16/5dde3e02a37ec)
     - [filecrypt](https://www.filecrypt.cc/Container/0CA17ACF78.html)
     - [keeplinks](https://www.keeplinks.org/p16/5dde3e0879499)
+  - Tokyo Xanadu eX+ Free Download | 2026-12-19 ([Source: SteamRIP](https://steamrip.com/tokyo-xanadu-ex-free-download/))
+    - [bzzhr](https://bzzhr.to/15e4l584mvs2)
   - Tokyo Xtreme Racer | 2025-12-04 ([Source: Elamigos](https://elamigos.site/data/Tokyo_Xtreme_Racer_MULTi4_-_ElAmigos.html))
     - [filecrypt](https://filecrypt.cc/Container/81021918A7.html)
     - [keeplinks](https://www.keeplinks.org/p16/68db050e614cb)
@@ -82154,6 +82184,10 @@
     - [1337x](https://1337x.to/torrent/6273694/Ete-v1-0-2-Bonus-Soundtracks-ENG-FRA-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:A7D59E332C4134CD263E11A579953FCC169D9024&dn=%26Eacute%3Bt%26eacute%3B+%28v1.0.2+%2B+Bonus+Soundtracks%2C+ENG%2FFRA%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=udp%3A%2F%2Fbt2.archive.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fbt1.archive.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.filemail.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
     - [tapochek](https://tapochek.net/viewtopic.php?p=3014054)
+
+- Initial: Ö
+  - Öoo Free Download | 2026-12-19 ([Source: SteamRIP](https://steamrip.com/ooo-free-download/))
+    - [bzzhr](https://bzzhr.to/5hgbo2chbs2p)
 
 - Initial: 追
   - 追曙 Free Download | 2026-07-31 ([Source: SteamRIP](https://steamrip.com/%e8%bf%bd%e6%9b%99-free-download/))
