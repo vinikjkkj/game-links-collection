@@ -329,6 +329,8 @@
     - [rutor](https://rutor.info/torrent/1115781/771-smile-and-work-2026-pc-repack-ot-fitgirl)
     - <a href="magnet:?xt=urn:btih:e0138fc09db209ea4b8c87d66a1f5552ca34a389&dn=rutor.info_771%3A+Smile+and+Work+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
     - [tapochek](https://tapochek.net/viewtopic.php?p=3151690)
+  - 777 HERO ~The One Who Defies Time~ Free Download | 2026-12-22 ([Source: SteamRIP](https://steamrip.com/777-hero-the-one-who-defies-time-free-download/))
+    - [bzzhr](https://bzzhr.to/tt7rblyysrmy)
   - 7th Domain: Tree of Chaos – v1.1.5 | 2024-10-07 ([Source: Fitgirl](https://fitgirl-repacks.site/7th-domain-tree-of-chaos/))
     - [1337x](https://1337x.to/torrent/6232959/7th-Domain-Tree-of-Chaos-v1-1-5-MULTi4-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:CB8672207D26D2310A083FC30E6FC10D95DEC7C9&dn=7th+Domain%3A+Tree+of+Chaos+%28v1.1.5%2C+MULTi4%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=udp%3A%2F%2Fbt2.archive.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fbt1.archive.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.filemail.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
@@ -1008,6 +1010,15 @@
     - [tapochek](https://tapochek.net/viewtopic.php?p=3069304)
   - Abyssal Lapidary Free Download | 2026-12-13 ([Source: SteamRIP](https://steamrip.com/abyssal-lapidary-free-download/))
     - [bzzhr](https://bzzhr.to/oa4x3kvwedhm)
+  - Abyssal Lapidary – v1.0.4 | 2026-12-22 ([Source: Fitgirl](https://fitgirl-repacks.site/abyssal-lapidary/))
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?4a703a056979f4cc#3DMeXH8j8ucgfsD6vD2DzqV21e4rdSBgjwcKbyrjAniD)
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?be99e2e81d8bf1d7#5vZiqRJitgdHHiHDPPfNnBPJ2HpvU4HaMfgLN9u2ackv)
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?78c5b339f40afcc0#EnyAYpon5eYkKZfq8kirnF3m8jcB7rL3JwicPyVUnmHh)
+    - [1337x](https://1337x.to/torrent/6784137/Abyssal-Lapidary-v1-0-4-MULTi10-FitGirl-Repack/)
+    - <a href="magnet:?xt=urn:btih:AA5991FDD834CC7418221FD79DA515CE04E2B8F2&dn=Abyssal+Lapidary+%28v1.0.4%2C+MULTi10%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+    - [rutor](https://rutor.info/torrent/1120125/abyssal-lapidary-v-1.0.4-2026-pc-repack-ot-fitgirl)
+    - <a href="magnet:?xt=urn:btih:aa5991fdd834cc7418221fd79da515ce04e2b8f2&dn=rutor.info_Abyssal+Lapidary+%5Bv+1.0.4%5D+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+    - [tapochek](https://tapochek.net/viewtopic.php?p=3157786)
   - Abyssus | 2026-01-16 ([Source: Elamigos](https://elamigos.site/data/Abyssus_MULTi9_-_ElAmigos.html))
     - [filecrypt](https://filecrypt.cc/Container/8A1080B937.html)
     - [keeplinks](https://www.keeplinks.org/p16/689b6b867bf11)
@@ -37001,6 +37012,8 @@
     - [filecrypt](https://www.filecrypt.cc/Container/6A96B4C74E.html)
     - [buzzheavier](https://buzzheavier.com/ue1lr8hfi2ma)
     - [1fichier](https://1fichier.com/?licbw5zkaulecado9dnh)
+  - IT THINKS! – Build Your Own GPU Free Download | 2026-12-22 ([Source: SteamRIP](https://steamrip.com/it-thinks-build-your-own-gpu-free-download/))
+    - [bzzhr](https://bzzhr.to/mndfj1dvnij4)
   - ITORAH | 2022-03-22 ([Source: Fitgirl](https://fitgirl-repacks.site/itorah/))
     - [1337x](https://1337x.to/torrent/5191725/ITORAH-MULTi9-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:6B75A39CBA1D1295DF32AC811BD3E2429C62DBD6&dn=ITORAH+%28MULTi9%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2F46.148.18.250%3A2710&tr=udp%3A%2F%2Fopentor.org%3A2710&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2730%2Fannounce&tr=udp%3A%2F%2F9.rarbg.to%3A2770%2Fannounce&tr=udp%3A%2F%2Ftracker.pirateparty.gr%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.local%2Fannounce&tr=http%3A%2F%2Fretracker.ip.ncnet.ru%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fipv4.tracker.harry.lu%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
@@ -64156,6 +64169,8 @@
     - [hermietkreeft](https://pastefg.hermietkreeft.site/?a24b9516747ab67a#JCS4wXBzo7CzSRDfGqqjeW9QHuXpAdQJtq3jPjQqLh2Q)
     - [crackhub](https://crackhub.site/shipwreck-escape-fitgirl-repack/)
     - [hermietkreeft](https://pastefg.hermietkreeft.site/?90492597b2e24aa5#Hop12xUufsTjZ38ez7FamYdnQmzTUNRmNdhQFpdqCt5k)
+  - Shipwrecked 64 Free Download | 2026-12-22 ([Source: SteamRIP](https://steamrip.com/shipwrecked-64-free-download/))
+    - [bzzhr](https://bzzhr.to/x8z83oi9qodc)
   - SHIRIME: The Curse of Butt-Eye | 2023-04-02 ([Source: Fitgirl](https://fitgirl-repacks.site/shirime-the-curse-of-butt-eye/))
     - [1337x](https://1337x.to/torrent/5610487/SHIRIME-The-Curse-of-Butt-Eye-MULTi3-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:5FC52368A7A406DBF1D8B67B8944ED4AF631B2F1&dn=SHIRIME%3A+The+Curse+of+Butt-Eye+%28MULTi3%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969&tr=udp%3A%2F%2Fopentor.org%3A2710&tr=udp%3A%2F%2F9.rarbg.me%3A2730%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2770%2Fannounce&tr=udp%3A%2F%2F9.rarbg.to%3A2720%2Fannounce&tr=udp%3A%2F%2F9.rarbg.to%3A2730%2Fannounce&tr=udp%3A%2F%2F9.rarbg.to%3A2770%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
@@ -74784,6 +74799,9 @@
     - [1337x](https://1337x.to/torrent/6087261/The-Foretold-Westmark-Legacy-MULTi4-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:55C624451B1558ACA9C9880A955AABC39DB21ACB&dn=The+Foretold%3A+Westmark+Legacy+%28MULTi4%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
     - [tapochek](https://tapochek.net/viewtopic.php?p=2978354)
+  - The Forever Winter Free Download | 2026-12-22 ([Source: SteamRIP](https://steamrip.com/the-forever-winter-free-download/))
+    - [gofile](https://gofile.io/d/aqeNGzfO)
+    - [bzzhr](https://bzzhr.to/3e4n361ymkaf)
   - The Forgotten City | 2021-08-31 ([Source: Elamigos](https://elamigos.site/data/The_Forgotten_City_MULTi6_-_ElAmigos.html))
     - [filecrypt](https://www.filecrypt.cc/Container/79F368CF41.html)
     - [keeplinks](https://www.keeplinks.org/p16/61013b64dbeae)
@@ -81016,6 +81034,8 @@
     - [megadb](https://megadb.net/dx70131pdchx)
   - We Love Katamari REROLL+ Royal Reverie Free Download | 2024-03-10 ([Source: SteamRIP](https://steamrip.com/we-love-katamari-reroll-royal-reverie-free-download-1w/))
     - [megadb](https://megadb.net/bhbb5zkpi1an)
+  - We March as One Free Download | 2026-12-22 ([Source: SteamRIP](https://steamrip.com/we-march-as-one-free-download/))
+    - [bzzhr](https://bzzhr.to/0tbo0mywkkaa)
   - We Need To Go Deeper Free Download (v1.6.6) | 2024-09-03 ([Source: SteamRIP](https://steamrip.com/we-need-to-go-deeper-free-download-1c/))
     - [megadb](https://megadb.net/t3xyl39paoyr)
   - We Were Here Forever Free Download (v1.2.3 + Co-op) | 2025-10-17 ([Source: SteamRIP](https://steamrip.com/we-were-here-forever-free-download-p1/))
