@@ -2042,6 +2042,8 @@
     - [keeplinks](https://www.keeplinks.org/p16/6126682bcfaeb)
     - [filecrypt](https://www.filecrypt.cc/Container/3F35209F13.html)
     - [keeplinks](https://www.keeplinks.org/p16/612667e477f31)
+  - AI Learns To Drive Free Download | 2026-12-23 ([Source: SteamRIP](https://steamrip.com/ai-learns-to-drive-free-download/))
+    - [bzzhr](https://bzzhr.to/7ujt9f6egkxm)
   - AI Limit Deluxe Edition | 2026-04-14 ([Source: Elamigos](https://elamigos.site/data/AI_Limit_Deluxe_Edition_MULTi10_-_ElAmigos.html))
     - [filecrypt](https://filecrypt.cc/Container/944433C18E.html)
     - [keeplinks](https://www.keeplinks.org/p16/67e5703f9c119)

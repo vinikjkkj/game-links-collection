@@ -1,5 +1,7 @@
 # Latest Games
 
+- AI Learns To Drive Free Download | 2026-12-23 ([Source: SteamRIP](https://steamrip.com/ai-learns-to-drive-free-download/))
+  - [bzzhr](https://bzzhr.to/7ujt9f6egkxm)
 - Abyssal Lapidary – v1.0.4 | 2026-12-22 ([Source: Fitgirl](https://fitgirl-repacks.site/abyssal-lapidary/))
   - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?4a703a056979f4cc#3DMeXH8j8ucgfsD6vD2DzqV21e4rdSBgjwcKbyrjAniD)
   - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?be99e2e81d8bf1d7#5vZiqRJitgdHHiHDPPfNnBPJ2HpvU4HaMfgLN9u2ackv)
@@ -115,5 +117,3 @@
   - [rutor](https://rutor.info/torrent/1119629/jyoka-castle-town-2026-pc-repack-ot-fitgirl)
   - <a href="magnet:?xt=urn:btih:aa9d435773193292a48e04a6ec402475615afc53&dn=rutor.info_Jyoka+-Castle+town-+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
   - [tapochek](https://tapochek.net/viewtopic.php?p=3157097)
-- DataCenter Tycoon Free Download (Build 27475435 + Co-op) | 2026-12-18 ([Source: SteamRIP](https://steamrip.com/datacenter-tycoon-free-download/))
-  - [bzzhr](https://bzzhr.to/1sdr5uh46noj)
