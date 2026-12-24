@@ -1,5 +1,14 @@
 # Latest Games
 
+- Novus Orbis + Bonus OST | 2026-12-24 ([Source: Fitgirl](https://fitgirl-repacks.site/novus-orbis/))
+  - [datanodes](https://datanodes.to/zl01b055ga0j/Novus_Orbis_plus_OST_--_fitgirl-repacks.site_--_.rar)
+  - [fuckingfast](https://fuckingfast.co/y283y0u06tm2#Novus_Orbis_plus_OST_--_fitgirl-repacks.site_--_.rar)
+  - [filekeeper](https://filekeeper.net/t1ts8deztmuv/Novus_Orbis_plus_OST_--_fitgirl-repacks.site_--_.rar)
+  - [1337x](https://1337x.to/torrent/6785294/Novus-Orbis-Bonus-OST-MULTi8-FitGirl-Repack-Selective-Download-from-253-MB/)
+  - <a href="magnet:?xt=urn:btih:2DD3ACE17EA142B32AD511CD32FD538EDF2ABF94&dn=Novus+Orbis+%28%2B+Bonus+OST%2C+MULTi8%29+%5BFitGirl+Repack%2C+Selective+Download+-+from+253+MB%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+  - [rutor](https://rutor.info/torrent/1120380/novus-orbis-dlc-2026-pc-repack-ot-fitgirl)
+  - <a href="magnet:?xt=urn:btih:2dd3ace17ea142b32ad511cd32fd538edf2abf94&dn=rutor.info_Novus+Orbis+%5B%2B+DLC%5D+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+  - [tapochek](https://tapochek.net/viewtopic.php?p=3158144)
 - AI Learns To Drive Free Download | 2026-12-23 ([Source: SteamRIP](https://steamrip.com/ai-learns-to-drive-free-download/))
   - [bzzhr](https://bzzhr.to/7ujt9f6egkxm)
 - Abyssal Lapidary – v1.0.4 | 2026-12-22 ([Source: Fitgirl](https://fitgirl-repacks.site/abyssal-lapidary/))
@@ -108,12 +117,3 @@
   - [bzzhr](https://bzzhr.to/clig3la296jm)
 - Öoo Free Download | 2026-12-19 ([Source: SteamRIP](https://steamrip.com/ooo-free-download/))
   - [bzzhr](https://bzzhr.to/5hgbo2chbs2p)
-- Jyoka: Castle Town | 2026-12-18 ([Source: Fitgirl](https://fitgirl-repacks.site/jyoka-castle-town/))
-  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?4160af3e797e2ade#5u8gEELLHSUPN5QzqBVT1artDh7fD6jehPu3zG2ytTTS)
-  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?ce5751469645ef21#EUggqoEjyKs5uFe3jVLaP3cmmKFFiX5eCorSA9SPC9di)
-  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?4d28c9aded3ee35a#GZK5gmLQM57FDF1kv25KgEYMV3nvMv4bowaWw74Wyr6N)
-  - [1337x](https://1337x.to/torrent/6781727/Jyoka-Castle-Town-MULTi6-FitGirl-Repack/)
-  - <a href="magnet:?xt=urn:btih:AA9D435773193292A48E04A6EC402475615AFC53&dn=Jyoka%3A+Castle+Town+%28MULTi6%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
-  - [rutor](https://rutor.info/torrent/1119629/jyoka-castle-town-2026-pc-repack-ot-fitgirl)
-  - <a href="magnet:?xt=urn:btih:aa9d435773193292a48e04a6ec402475615afc53&dn=rutor.info_Jyoka+-Castle+town-+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
-  - [tapochek](https://tapochek.net/viewtopic.php?p=3157097)
