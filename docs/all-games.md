@@ -3532,6 +3532,8 @@
     - [keeplinks](https://www.keeplinks.org/p16/65d242c08c98a)
     - [filecrypt](https://www.filecrypt.cc/Container/0EAEF55A84.html)
     - [keeplinks](https://www.keeplinks.org/p16/65d242b4afedd)
+  - Ant Mill Inc Free Download | 2026-12-25 ([Source: SteamRIP](https://steamrip.com/ant-mill-inc-free-download/))
+    - [bzzhr](https://bzzhr.to/9gqmz2jswms9)
   - ANTHEM#9 | 2026-02-06 ([Source: Fitgirl](https://fitgirl-repacks.site/anthem9/))
     - [datanodes](https://datanodes.to/q1msl8g86a4y/ANTHEM9_--_fitgirl-repacks.site_--_.rar)
     - [fuckingfast](https://fuckingfast.co/tppuut589ugz#ANTHEM9_--_fitgirl-repacks.site_--_.rar)
@@ -27249,6 +27251,8 @@
     - [rutor](http://rutor.info/torrent/1032485/flight-catastrophe-2025-pc-repack-ot-fitgirl)
     - <a href="magnet:?xt=urn:btih:5f2f541a8548eb94c498c15a6a672852045b5001&dn=rutor.info_Flight+Catastrophe+%282025%29+PC+%7C+Repack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
     - [tapochek](https://tapochek.net/viewtopic.php?p=3045393)
+  - Flight Of Nova Free Download | 2026-12-25 ([Source: SteamRIP](https://steamrip.com/flight-of-nova-free-download/))
+    - [bzzhr](https://bzzhr.to/k8glrncd7p17)
   - Fling to the Finish: Supporter Bundle + 6 DLCs | 2024-01-22 ([Source: Fitgirl](https://fitgirl-repacks.site/fling-to-the-finish/))
     - [1337x](https://1337x.to/torrent/5966265/Fling-to-the-Finish-Supporter-Bundle-6-DLCs-MULTi18-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:00A5DDAF9FDDF67818CD46CE1FC80EA896534707&dn=Fling+to+the+Finish%3A+Supporter+Bundle+%28%2B+6+DLCs%2C+MULTi18%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgtracker.com%3A1096%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
@@ -67730,6 +67734,8 @@
     - [keeplinks](https://www.keeplinks.org/p16/682c54b3d75b0)
     - [filecrypt](https://filecrypt.cc/Container/C34A52883F.html)
     - [keeplinks](https://www.keeplinks.org/p16/682c54a9be771)
+  - Standard Procedures Free Download (Build 27664263 + Online) | 2026-12-25 ([Source: SteamRIP](https://steamrip.com/standard-procedures-free-download/))
+    - [bzzhr](https://bzzhr.to/ulpv5i5m4ruj)
   - STANDBOX Free Download (v1.0) | 2024-03-10 ([Source: SteamRIP](https://steamrip.com/standbox-free-download-i1/))
     - [megadb](https://megadb.net/n7o6t7f12hk9)
   - Star Birds Free Download (Build 19962749) | 2025-09-16 ([Source: SteamRIP](https://steamrip.com/star-birds-free-download/))

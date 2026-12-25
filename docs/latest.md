@@ -1,5 +1,11 @@
 # Latest Games
 
+- Ant Mill Inc Free Download | 2026-12-25 ([Source: SteamRIP](https://steamrip.com/ant-mill-inc-free-download/))
+  - [bzzhr](https://bzzhr.to/9gqmz2jswms9)
+- Flight Of Nova Free Download | 2026-12-25 ([Source: SteamRIP](https://steamrip.com/flight-of-nova-free-download/))
+  - [bzzhr](https://bzzhr.to/k8glrncd7p17)
+- Standard Procedures Free Download (Build 27664263 + Online) | 2026-12-25 ([Source: SteamRIP](https://steamrip.com/standard-procedures-free-download/))
+  - [bzzhr](https://bzzhr.to/ulpv5i5m4ruj)
 - Novus Orbis + Bonus OST | 2026-12-24 ([Source: Fitgirl](https://fitgirl-repacks.site/novus-orbis/))
   - [datanodes](https://datanodes.to/zl01b055ga0j/Novus_Orbis_plus_OST_--_fitgirl-repacks.site_--_.rar)
   - [fuckingfast](https://fuckingfast.co/y283y0u06tm2#Novus_Orbis_plus_OST_--_fitgirl-repacks.site_--_.rar)
@@ -104,16 +110,3 @@
   - [bzzhr](https://bzzhr.to/8a1dpl8a9bwe)
 - just volleyball Free Download | 2026-12-19 ([Source: SteamRIP](https://steamrip.com/just-volleyball-free-download/))
   - [bzzhr](https://bzzhr.to/61l980mhd0fe)
-- Handmancers – v1.0.1 | 2026-12-19 ([Source: Fitgirl](https://fitgirl-repacks.site/handmancers/))
-  - [datanodes](https://datanodes.to/am0kdl37qktv/Handmancers_--_fitgirl-repacks.site_--_.rar)
-  - [fuckingfast](https://fuckingfast.co/rxg12wyzldxt#Handmancers_--_fitgirl-repacks.site_--_.rar)
-  - [filekeeper](https://filekeeper.net/27ot7edsh7id/Handmancers_--_fitgirl-repacks.site_--_.rar)
-  - [1337x](https://1337x.to/torrent/6782240/Handmancers-v1-0-1-MULTi14-FitGirl-Repack/)
-  - <a href="magnet:?xt=urn:btih:544530B221D7F915DB10943666A844E5882C0FD9&dn=Handmancers+%28v1.0.1%2C+MULTi14%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
-  - [rutor](https://rutor.info/torrent/1119762/handmancers-v-1.0.1-2026-pc-repack-ot-fitgirl)
-  - <a href="magnet:?xt=urn:btih:544530b221d7f915db10943666a844e5882c0fd9&dn=rutor.info_Handmancers+%5Bv+1.0.1%5D+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
-  - [tapochek](https://tapochek.net/viewtopic.php?p=3157241)
-- Kill The Clock Free Download | 2026-12-19 ([Source: SteamRIP](https://steamrip.com/kill-the-clock-free-download/))
-  - [bzzhr](https://bzzhr.to/clig3la296jm)
-- Öoo Free Download | 2026-12-19 ([Source: SteamRIP](https://steamrip.com/ooo-free-download/))
-  - [bzzhr](https://bzzhr.to/5hgbo2chbs2p)
