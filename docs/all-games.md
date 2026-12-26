@@ -2832,6 +2832,15 @@
     - [hermietkreeft](https://pastefg.hermietkreeft.site/?8b714917b8b4f2a8#dtbzM93VTK8apKD967ZmuEscmVEDf39cX5SntU4cJJd)
     - [crackhub](https://crackhub.site/aluna-sentinel-of-the-shards-v1-06-fitgirl-repack/)
     - [hermietkreeft](https://pastefg.hermietkreeft.site/?8e97d003fc61c56c#HzeeuGMUD2Px26tifvksxWCnueA3SMyF9kawyBMVPnW7)
+  - Always With You + Bonus OST | 2026-12-26 ([Source: Fitgirl](https://fitgirl-repacks.site/always-with-you/))
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?c386c78df87009a9#94NpEQkbyxBXrh7iNgz66JVsv2uZUsQpCtWb4RZHyvv6)
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?33a1a32fa52cc7ff#69XwJgK555gVeqZ24aLTpcCgvq8SGDUDXVwaxu9mENcK)
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?eb29cef6449c76fc#FAXnWAXzPKKQSGy47BDUPahSKzLxdXnVcURVwzsVhZnv)
+    - [1337x](https://1337x.to/torrent/6786340/Always-With-You-Bonus-OST-MULTi8-FitGirl-Repack/)
+    - <a href="magnet:?xt=urn:btih:31B3C52DF123D678DFFA13693431FAA503EFAC8F&dn=Always+With+You+%28%2B+Bonus+OST%2C+MULTi8%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+    - [rutor](https://rutor.info/torrent/1120683/always-with-you-dlc-2026-pc-repack-ot-fitgirl)
+    - <a href="magnet:?xt=urn:btih:31b3c52df123d678dffa13693431faa503efac8f&dn=rutor.info_Always+With+You+%5B%2B+DLC%5D+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+    - [tapochek](https://tapochek.net/viewtopic.php?p=3158512)
   - Am I Nima Free Download (v1.0.8) | 2026-11-30 ([Source: SteamRIP](https://steamrip.com/am-i-nima-free-download/))
     - [megadb](https://megadb.net/7cdbb380caf088f1)
   - Amanda the Adventurer 2 Free Download (v1.0.5) | 2024-11-23 ([Source: SteamRIP](https://steamrip.com/amanda-the-adventurer-2-free-download/))
@@ -10229,6 +10238,8 @@
     - [hermietkreeft](https://pastefg.hermietkreeft.site/?a13a59a8bc344d41#Drv1uAyXftrieJuvwmSSZiZpyMuCR5K497roGcDGkv6F)
     - [hermietkreeft](https://pastefg.hermietkreeft.site/?3fea4242674ec1d1#J9mkWgrAWbH2xyM4j1LxLNvtSzk8ndS3AfsTz9XrSzch)
     - [crackhub](https://crackhub.site/bunhouse-fitgirl-repack/)
+  - Bunnyrama Free Download | 2026-12-26 ([Source: SteamRIP](https://steamrip.com/bunnyrama-free-download/))
+    - [bzzhr](https://bzzhr.to/blovnkdot0sw)
   - Burden of Command – v1.0.111 + 2 DLCs/Bonuses | 2026-02-27 ([Source: Fitgirl](https://fitgirl-repacks.site/burden-of-command/))
     - [1337x](https://1337x.to/torrent/6595089/Burden-of-Command-v1-0-111-2-DLCs-Bonuses-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:25C9E411689C67B11501362A2D9FDFF42A7E92B0&dn=Burden+of+Command+%28v1.0.111+%2B+2+DLCs%2FBonuses%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.skynetcloud.site%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
