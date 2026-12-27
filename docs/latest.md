@@ -1,5 +1,16 @@
 # Latest Games
 
+- Dinghai: The Ocean Pillar – v1.105.127.185 | 2026-12-27 ([Source: Fitgirl](https://fitgirl-repacks.site/dinghai-the-ocean-pillar/))
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?4911f7599413988c#5P3xPRtm44WPw895EsfTJRjq95TWxqABLiQ9wwLmHXvS)
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?1950296e753e6b00#F9ZCreLFWmSERoRgL5QrS5jpDriL5TbcwxrttJDZ7H23)
+  - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?ac21a68a6531928a#43zEQnk4eaMHNzdfYv2dLRRDipaRAmfcohLANfgFPQ9o)
+  - [1337x](https://1337x.to/torrent/6786909/Dinghai-The-Ocean-Pillar-v1-105-127-185-MULTi5-FitGirl-Repack-Selective-Download-from-6-6-GB/)
+  - <a href="magnet:?xt=urn:btih:AD4D59C93F5EB39F9E47C409C127250EE8E6DB7F&dn=Dinghai%3A+The+Ocean+Pillar+%28v1.105.127.185%2C+MULTi5%29+%5BFitGirl+Repack%2C+Selective+Download+-+from+6.6+GB%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.skynetcloud.site%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+  - [tapochek](https://tapochek.net/viewtopic.php?p=3158657)
+- Screw Drivers Free Download | 2026-12-27 ([Source: SteamRIP](https://steamrip.com/screw-drivers-free-download/))
+  - [bzzhr](https://bzzhr.to/ol6zd4rgm88d)
+- Dwarflings Free Download | 2026-12-27 ([Source: SteamRIP](https://steamrip.com/dwarflings-free-download/))
+  - [bzzhr](https://bzzhr.to/40kgzkzu1g7m)
 - Always With You + Bonus OST | 2026-12-26 ([Source: Fitgirl](https://fitgirl-repacks.site/always-with-you/))
   - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?c386c78df87009a9#94NpEQkbyxBXrh7iNgz66JVsv2uZUsQpCtWb4RZHyvv6)
   - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?33a1a32fa52cc7ff#69XwJgK555gVeqZ24aLTpcCgvq8SGDUDXVwaxu9mENcK)
@@ -111,9 +122,3 @@
   - [1337x](https://1337x.to/torrent/6782384/Funeral-for-the-Sun-Bonus-OST-FitGirl-Repack/)
   - <a href="magnet:?xt=urn:btih:0EBD5552A55D12F947FF09845361B5AB0CE774A9&dn=Funeral+for+the+Sun+%28%2B+Bonus+OST%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.skynetcloud.site%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
   - [tapochek](https://tapochek.net/viewtopic.php?p=3157282)
-- Tokyo Xanadu eX+ Free Download | 2026-12-19 ([Source: SteamRIP](https://steamrip.com/tokyo-xanadu-ex-free-download/))
-  - [bzzhr](https://bzzhr.to/15e4l584mvs2)
-- Ski-E-O! Ski Resort Tycoon Free Download | 2026-12-19 ([Source: SteamRIP](https://steamrip.com/ski-e-o-ski-resort-tycoon-free-download/))
-  - [bzzhr](https://bzzhr.to/n0woqhbnr6sj)
-- Normal Golf Game Free Download | 2026-12-19 ([Source: SteamRIP](https://steamrip.com/normal-golf-game-free-download/))
-  - [bzzhr](https://bzzhr.to/240001y4eyjv)

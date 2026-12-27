@@ -18890,6 +18890,13 @@
   - Dinghai: The Ocean Pillar Free Download | 2026-12-05 ([Source: SteamRIP](https://steamrip.com/dinghai-the-ocean-pillar-free-download/))
     - [gofile](https://gofile.io/d/sA8IPtpH)
     - [bzzhr](https://bzzhr.to/p4npzw3a6a20)
+  - Dinghai: The Ocean Pillar – v1.105.127.185 | 2026-12-27 ([Source: Fitgirl](https://fitgirl-repacks.site/dinghai-the-ocean-pillar/))
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?4911f7599413988c#5P3xPRtm44WPw895EsfTJRjq95TWxqABLiQ9wwLmHXvS)
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?1950296e753e6b00#F9ZCreLFWmSERoRgL5QrS5jpDriL5TbcwxrttJDZ7H23)
+    - [fitgirl-repacks](https://paste.fitgirl-repacks.site/?ac21a68a6531928a#43zEQnk4eaMHNzdfYv2dLRRDipaRAmfcohLANfgFPQ9o)
+    - [1337x](https://1337x.to/torrent/6786909/Dinghai-The-Ocean-Pillar-v1-105-127-185-MULTi5-FitGirl-Repack-Selective-Download-from-6-6-GB/)
+    - <a href="magnet:?xt=urn:btih:AD4D59C93F5EB39F9E47C409C127250EE8E6DB7F&dn=Dinghai%3A+The+Ocean+Pillar+%28v1.105.127.185%2C+MULTi5%29+%5BFitGirl+Repack%2C+Selective+Download+-+from+6.6+GB%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.skynetcloud.site%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+    - [tapochek](https://tapochek.net/viewtopic.php?p=3158657)
   - Dinkum | 2025-06-30 ([Source: Elamigos](https://elamigos.site/data/Dinkum_MULTi12_-_ElAmigos.html))
     - [filecrypt](https://filecrypt.cc/Container/60AC91EB2B.html)
     - [keeplinks](https://www.keeplinks.org/p16/680908b27f0de)
@@ -21787,6 +21794,8 @@
     - [hermietkreeft](https://pastefg.hermietkreeft.site/?c9904d8e3263d4ae#6aR7pcbU7UemUcWpmWmCm4DJyvUp1e9Q7Z4EwToSYavg)
   - Dwarfenstein Free Download (Build 8743468) | 2024-03-11 ([Source: SteamRIP](https://steamrip.com/dwarfenstein-free-download-1h/))
     - [megadb](https://megadb.net/cqie82arxnxo)
+  - Dwarflings Free Download | 2026-12-27 ([Source: SteamRIP](https://steamrip.com/dwarflings-free-download/))
+    - [bzzhr](https://bzzhr.to/40kgzkzu1g7m)
   - Dwarven Realms – v1.0.100 + Windows 7 Fix | 2024-09-29 ([Source: Fitgirl](https://fitgirl-repacks.site/dwarven-realms/))
     - [1337x](https://1337x.to/torrent/6227107/Dwarven-Realms-v1-0-100-Windows-7-Fix-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:AA5046A9C9FA1FFE9D01AC67BC0DE2CE00F1DAA9&dn=Dwarven+Realms+%28v1.0.100+%2B+Windows+7+Fix%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=udp%3A%2F%2Fbt2.archive.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fbt1.archive.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.filemail.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker1.bt.moack.co.kr%3A80%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
@@ -62587,6 +62596,8 @@
     - [tapochek](https://tapochek.net/viewtopic.php?p=3110053)
     - **Updates**
       - [Screamer_Update_v1746833-ElAmigos.rar](https://filecrypt.cc/Container/792AD661F4.html)
+  - Screw Drivers Free Download | 2026-12-27 ([Source: SteamRIP](https://steamrip.com/screw-drivers-free-download/))
+    - [bzzhr](https://bzzhr.to/ol6zd4rgm88d)
   - ScrewUp – v0.4.2.5 | 2022-01-09 ([Source: Fitgirl](https://fitgirl-repacks.site/screwup/))
     - [1337x](https://1337x.to/torrent/5108265/ScrewUp-v0-4-2-5-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:8A367031224F0E895363C53E36A2DA34C54E1009&dn=ScrewUp+%28v0.4.2.5%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2F46.148.18.250%3A2710&tr=udp%3A%2F%2Fopentor.org%3A2710&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2730%2Fannounce&tr=udp%3A%2F%2F9.rarbg.to%3A2770%2Fannounce&tr=udp%3A%2F%2Ftracker.pirateparty.gr%3A6969%2Fannounce&tr=http%3A%2F%2Fretracker.local%2Fannounce&tr=http%3A%2F%2Fretracker.ip.ncnet.ru%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fipv4.tracker.harry.lu%3A80%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce">Torrent</a>
