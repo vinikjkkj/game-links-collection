@@ -661,6 +661,8 @@
     - [1337x](https://1337x.to/torrent/6539735/A-Pizza-Delivery-v1-2-4-Bonus-OST-MULTi6-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:48DFA231D2937AE960A253D4464AAAF36AC47196&dn=A+Pizza+Delivery+%28v1.2.4+%2B+Bonus+OST%2C+MULTi6%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.skynetcloud.site%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
     - [tapochek](https://tapochek.net/viewtopic.php?p=3090960)
+  - A Place for Hue Free Download | 2026-12-28 ([Source: SteamRIP](https://steamrip.com/a-place-for-hue-free-download/))
+    - [bzzhr](https://bzzhr.to/rx7w0z2x3wt9)
   - A Plague Tale: Innocence | 2019-11-14 ([Source: Elamigos](https://elamigos.site/data/A_Plague_Tale_Innocence_MULTi11__ElAmigos_-_z9qSrnyc.html))
     - [filecrypt](https://www.filecrypt.cc/Container/FE112DDC75.html)
     - [keeplinks](https://www.keeplinks.org/p16/5ddd0fccc2f90)
@@ -9395,6 +9397,8 @@
     - [tapochek](https://tapochek.net/viewtopic.php?p=3084936)
     - **Updates**
       - [Bounty.Star.Update.3-RUNE.rar](https://filecrypt.cc/Container/013B87502E.html)
+  - Bow Before the Horde Free Download | 2026-12-28 ([Source: SteamRIP](https://steamrip.com/bow-before-the-horde-free-download/))
+    - [bzzhr](https://bzzhr.to/kupcyctvv21n)
   - Bowling Alley Simulator Free Download | 2026-07-20 ([Source: SteamRIP](https://steamrip.com/bowling-alley-simulator-free-download/))
     - [bzzhr](https://bzzhr.to/z51hknpnju9w)
   - Box Bakery Free Download (v1.0.2.34) | 2026-04-04 ([Source: SteamRIP](https://steamrip.com/box-bakery-free-download/))
@@ -12779,6 +12783,15 @@
   - Cinderia Free Download (v0.6.4) | 2026-04-11 ([Source: SteamRIP](https://steamrip.com/cinderia-free-download/))
     - [megadb](https://megadb.net/xckqhqq0syck)
     - [fileditchfiles](https://fileditchfiles.me/file.php?f=/alpha1/e9accbd5b655737fd931/Cinderia-SteamRIP.com.rar)
+  - Cinema Simulator 2027 – v1.5 | 2026-12-28 ([Source: Fitgirl](https://fitgirl-repacks.site/cinema-simulator-2027/))
+    - [datanodes](https://datanodes.to/5sri6rt69trc/Cinema_Simulator_2027_--_fitgirl-repacks.site_--_.rar)
+    - [fuckingfast](https://fuckingfast.co/hfoqydj9nqbl#Cinema_Simulator_2027_--_fitgirl-repacks.site_--_.rar)
+    - [filekeeper](https://filekeeper.net/hr0szyvnn6po/Cinema_Simulator_2027_--_fitgirl-repacks.site_--_.rar)
+    - [1337x](https://1337x.to/torrent/6787410/Cinema-Simulator-2027-v1-5-MULTi15-FitGirl-Repack/)
+    - <a href="magnet:?xt=urn:btih:707CA7BFFBB8AB1139746E6E8A1D059930E98072&dn=Cinema+Simulator+2027+%28v1.5%2C+MULTi15%29+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.fnix.net%3A6969%2Fannounce&tr=udp%3A%2F%2Fevan.im%3A6969%2Fannounce&tr=udp%3A%2F%2Fmartin-gebhardt.eu%3A25%2Fannounce&tr=https%3A%2F%2Fshahidrazi.online%3A443%2Fannounce&tr=http%3A%2F%2Fwegkxfcivgx.ydns.eu%3A80%2Fannounce&tr=http%3A%2F%2Flucke.fenesisu.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Fextracker.dahrkael.net%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.alaskantf.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.qingwa.pro%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.playground.ru%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
+    - [rutor](https://rutor.info/torrent/1120978/cinema-simulator-2027-v-1.5-2026-pc-repack-ot-fitgirl)
+    - <a href="magnet:?xt=urn:btih:707ca7bffbb8ab1139746e6e8a1d059930e98072&dn=rutor.info_Cinema+Simulator+2027+%5Bv+1.5%5D+%282026%29+PC+%7C+RePack+%D0%BE%D1%82+FitGirl&tr=udp://opentor.net:6969&tr=http://retracker.local/announce">Torrent</a>
+    - [tapochek](https://tapochek.net/viewtopic.php?p=3158779)
   - Cinema Theater Tycoon Free Download | 2026-11-11 ([Source: SteamRIP](https://steamrip.com/cinema-theater-tycoon-free-download/))
     - [bzzhr](https://bzzhr.to/pu1ao45rm1kp)
   - Cinemaster: Cinema Simulator – v1.6 | 2025-04-09 ([Source: Fitgirl](https://fitgirl-repacks.site/cinemaster-cinema-simulator/))
@@ -21124,6 +21137,8 @@
     - [hermietkreeft](https://pastefg.hermietkreeft.site/?1e0a553e8aaa0508#Cz1bmFq1DgjBdFPczbAdbAanygFBVm4NLhNu8AvpP1QF)
     - [hermietkreeft](https://pastefg.hermietkreeft.site/?e8d9dd37a73f1038#5qKdNyg7mMcgHpT3G6ayQm39rMbjbwY2iFH7hiNJMPtD)
     - [hermietkreeft](https://pastefg.hermietkreeft.site/?39fe2aa668e883d6#8kDUz7kTpE4L5BiedLgA25cUYsKXL6f5ZVPfsx9cWpuR)
+  - Dropnauts Free Download | 2026-12-28 ([Source: SteamRIP](https://steamrip.com/dropnauts-free-download/))
+    - [bzzhr](https://bzzhr.to/i7kohuu18hop)
   - DROS | 2023-07-23 ([Source: Fitgirl](https://fitgirl-repacks.site/dros/))
     - [1337x](https://1337x.to/torrent/5738830/DROS-FitGirl-Repack/)
     - <a href="magnet:?xt=urn:btih:B2BF9559DDD747C3BE2A5D704DCC53BFBA042179&dn=DROS+%5BFitGirl+Repack%5D&tr=udp%3A%2F%2Fopentor.net%3A6969&tr=udp%3A%2F%2Fopentor.org%3A2710&tr=udp%3A%2F%2F9.rarbg.me%3A2730%2Fannounce&tr=udp%3A%2F%2F9.rarbg.me%3A2770%2Fannounce&tr=udp%3A%2F%2F9.rarbg.to%3A2720%2Fannounce&tr=udp%3A%2F%2F9.rarbg.to%3A2730%2Fannounce&tr=udp%3A%2F%2F9.rarbg.to%3A2770%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ftracker.gbitt.info%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.ccp.ovh%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.internetwarriors.net%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.zer0day.to%3A1337%2Fannounce">Torrent</a>
@@ -26816,6 +26831,8 @@
     - [keeplinks](https://www.keeplinks.org/p16/5eee2110eb7b5)
   - Fire Pro Wrestling World Free Download (v2.15.2) | 2024-03-11 ([Source: SteamRIP](https://steamrip.com/fire-pro-wrestling-world-free-download-1q/))
     - [megadb](https://megadb.net/93hbxe6o8jbx)
+  - Fire Up the Stadium Free Download | 2026-12-28 ([Source: SteamRIP](https://steamrip.com/fire-up-the-stadium-free-download/))
+    - [bzzhr](https://bzzhr.to/e6uwkkckgjnf)
   - Firefight Free Download | 2026-09-20 ([Source: SteamRIP](https://steamrip.com/firefight-free-download/))
     - [bzzhr](https://bzzhr.to/gltxw1ztjfmp)
   - Firefighting Simulator Ignite | 2026-04-14 ([Source: Elamigos](https://elamigos.site/data/Firefighting_Simulator_Ignite_MULTi13_-_ElAmigos.html))
